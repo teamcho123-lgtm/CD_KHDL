@@ -135,6 +135,12 @@ CD_KHDL/
 
 ## 6. Cài Đặt & Chạy Thử
 
+> [!NOTE]
+> **Yêu cầu cấu hình & lưu ý lần chạy đầu:**
+> - **Môi trường:** Python **3.11+**, RAM khuyến nghị **8–16 GB**, dung lượng ổ đĩa trống tối thiểu **6–8 GB**.
+> - **Không bắt buộc GPU:** Mặc định `configs/hparams_inference.yaml` sử dụng `device: cpu` để chạy trên mọi máy tính. Nếu máy có GPU NVIDIA CUDA, đổi sang `device: cuda` để tăng tốc suy luận.
+> - **Kết nối Internet ở lần đầu:** Cần mạng để tải checkpoint từ [Release `v1.0.0`](https://github.com/teamcho123-lgtm/CD_KHDL/releases/tag/v1.0.0) (~1.45 GB) và tải cache backbone công khai từ Hugging Face / SpeechBrain (`whisper-small`, `xlm-roberta-base`, `spkrec-ecapa-voxceleb`). Từ lần chạy thứ 2 trở đi, hệ thống hoạt động offline hoàn toàn.
+
 ### 6.1. Cài đặt môi trường cục bộ
 
 **Linux / macOS (Bash):**
@@ -201,6 +207,34 @@ docker compose up -d --build
 ```
 
 Xem thêm hướng dẫn triển khai VPS Linux + Nginx SSL tại [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
+
+### 6.5. Hướng dẫn sử dụng chi tiết trên Web Dashboard
+
+Sau khi mở **`http://127.0.0.1:8000`** (đảm bảo huy hiệu trạng thái hiển thị `API Sẵn sàng · Đủ Model`), bạn có thể sử dụng đầy đủ 5 chức năng chính:
+
+1. **Tải tệp âm thanh (Audio Upload):**
+   - Hỗ trợ **WAV, MP3, M4A, AAC, FLAC, OGG, WebM** (dung lượng tối đa **20 MiB**, thời lượng **0.5 giây – 300 giây**).
+   - Có thể kéo thả trực tiếp 4 tệp mẫu song ngữ trong [`examples/audio/`](examples/audio/) để kiểm chứng nhanh.
+   - Tùy chọn nhập `user_id` đã đăng ký hoặc bật tự động nhận diện người nói (`identify_speaker`).
+2. **Thu âm trực tiếp (Microphone):**
+   - Ghi âm trực tiếp trên trình duyệt theo chuẩn **WAV PCM 16 kHz Mono**.
+   - *Lưu ý:* Trình duyệt chỉ cấp quyền micro khi truy cập qua `http://127.0.0.1:8000`, `http://localhost:8000` hoặc tên miền có **HTTPS**.
+3. **Phân tích Văn bản thuần (Text-Only Mode):**
+   - Nhập trực tiếp câu tiếng Việt hoặc tiếng Anh (`1–500` ký tự) để phân loại 4 cảm xúc (`Neutral`, `Angry`, `Happy`, `Sad`) bằng mô hình **Shared-Prefix Top-6 XLM-R**.
+4. **Cá nhân hóa Baseline (ECAPA-TDNN + Z-Score):**
+   - Vào mục đăng ký Baseline, nhập `user_id` hợp lệ (chỉ gồm chữ, số, `_`, `-`, dài tối đa 64 ký tự — regex `^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$`) và tải 1 đoạn giọng bình tĩnh rõ ràng (**≥ 1 giây**).
+   - Khi phân tích mẫu mới kèm cùng `user_id`, hệ thống xác minh danh tính bằng **Cosine Similarity** và tính độ lệch **Z-Score** so với giọng nền cá nhân.
+5. **Kiểm thử hàng loạt (Batch Test Runner):**
+   - Mặc định nạp sẵn **4 mẫu song ngữ** (`2 VI + 2 EN`) từ `examples/audio/`; tích chọn các mẫu và bấm chạy để đối chiếu độ chính xác Stress, Cảm xúc hợp nhất và Cảm xúc lời nói.
+
+#### Xử lý nhanh lỗi thường gặp
+
+| Hiện tượng / Mã lỗi | Nguyên nhân | Cách khắc phục |
+| :--- | :--- | :--- |
+| `/health` báo `degraded` (`stress_model_ready: false`) | Chưa tải đủ tệp trọng số `.pt` | Chạy `python download_models.py` rồi khởi động lại Uvicorn |
+| Kết quả trả `INSUFFICIENT_AUDIO` | Đoạn âm thanh quá ngắn, im lặng hoặc nhiễu không đo được $F_0$/Praat | Dùng tệp giọng nói rõ hơn, thời lượng `≥ 1s`, ít tạp âm nền |
+| HTTP `409 Conflict` khi đăng ký Baseline | `user_id` đã tồn tại (chống ghi đè mặc định) | Bật tùy chọn ghi đè (`overwrite=true`) hoặc gọi `DELETE /api/v1/baseline/{user_id}` |
+| HTTP `403 Forbidden` khi truy cập từ máy khác | Chế độ mặc định không có `API_KEY` chỉ mở cho `127.0.0.1` | Đặt biến `API_KEY` trong `.env` và gửi header `X-API-Key` |
 
 ---
 
