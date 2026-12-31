@@ -162,15 +162,21 @@ pip install -r requirements.txt
 Copy-Item .env.example .env
 ```
 
-### 6.2. Nạp trọng số mô hình (Model Checkpoints)
+### 6.2. Tải trọng số mô hình (1 lệnh tự động)
 
-Vì các tệp trọng số `.pt` vượt quá giới hạn **100 MB** của GitHub nên không được lưu trực tiếp trong Git. Để chạy đầy đủ mô hình đa phương thức và text head, đặt các tệp trọng số tại:
+Vì các tệp trọng số `.pt` vượt quá giới hạn **100 MB** của GitHub nên được lưu tại mục **Releases (`v1.0.0`)** của repository thay vì đưa trực tiếp vào Git. Chỉ cần chạy:
+
+```bash
+python download_models.py
+```
+
+Script sẽ tự động tải (kèm thanh tiến trình và kiểm tra **SHA-256**) 3 tệp vào đúng thư mục:
 
 ```text
 results/multimodal_bilingual_gpu/1986/
-├── multimodal_classifier.pt     # Checkpoint đa phương thức Whisper + XLM-R + Acoustic
-├── text_emotion_head.pt         # Checkpoint Shared-Prefix Top-6 XLM-R Text Head (81.91 MB)
-└── calibration_config.json      # Có thể copy từ docs/metrics/calibration_config.json
+├── multimodal_classifier.pt     # Checkpoint đa phương thức Whisper + XLM-R + Acoustic (~1.37 GB)
+├── text_emotion_head.pt         # Checkpoint Shared-Prefix Top-6 XLM-R Text Head (~81.9 MB)
+└── calibration_config.json      # Tự copy từ docs/metrics/ nếu đã có sẵn cục bộ (~5 KB)
 ```
 
 > Ngoài ra, có thể huấn luyện lại trực tiếp bằng GPU qua:
@@ -186,7 +192,7 @@ uvicorn api.main:app --host 127.0.0.1 --port 8000
 
 - **Web Dashboard:** `http://127.0.0.1:8000`
 - **Tài liệu Swagger UI:** `http://127.0.0.1:8000/docs`
-- Bạn có thể kéo thả ngay 4 tệp mẫu song ngữ trong [`examples/audio/`](examples/audio/) (`vi_happy_demo.wav`, `vi_angry_demo.wav`, `en_calm_demo.wav`, `en_angry_demo.wav`) lên giao diện để kiểm chứng.
+- **Batch Test Runner** trên giao diện tự động nạp sẵn **4 mẫu âm thanh song ngữ** từ [`examples/audio/`](examples/audio/) (`vi_happy_demo.wav`, `vi_angry_demo.wav`, `en_calm_demo.wav`, `en_angry_demo.wav`) để thử ngay mà không cần tải bộ dữ liệu gốc.
 
 ### 6.4. Chạy bằng Docker Compose
 

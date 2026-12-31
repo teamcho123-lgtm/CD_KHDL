@@ -31,19 +31,19 @@ RUN pip install --no-cache-dir --upgrade pip setuptools wheel && \
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy source code, configurations, and web frontend
+# Copy source code, configurations, demo samples, and web frontend
 COPY configs/ configs/
 COPY src/ src/
 COPY api/ api/
 COPY frontend/ frontend/
-COPY train.py .
+COPY examples/ examples/
+COPY train.py download_models.py ./
 
-# Copy trained model checkpoints and SpeechBrain pretrained weights
-COPY pretrained_models/ pretrained_models/
+# Copy trained model checkpoints if present (results/.gitkeep keeps this safe on clean clones)
 COPY results/ results/
 
-# Create dynamic directories for baseline profiles and benchmarks
-RUN mkdir -p data/baseline_profiles data/collected_benchmark/wavs
+# Create runtime directories for SpeechBrain cache, baseline profiles, and benchmarks
+RUN mkdir -p pretrained_models data/baseline_profiles data/collected_benchmark/wavs
 
 # Expose web service port
 EXPOSE 8000

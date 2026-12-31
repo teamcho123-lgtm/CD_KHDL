@@ -15,7 +15,8 @@ services:
       # - API_KEY=your_secret_api_key_here
       - ALLOWED_ORIGINS=*
     volumes:
-      # Lưu trữ bền vững dữ liệu baseline cá nhân và benchmark người dùng
+      # Lưu trữ bền vững cache SpeechBrain, baseline cá nhân và benchmark người dùng
+      - ./pretrained_models:/app/pretrained_models
       - ./data/baseline_profiles:/app/data/baseline_profiles
       - ./data/collected_benchmark:/app/data/collected_benchmark
     healthcheck:

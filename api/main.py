@@ -395,14 +395,20 @@ def _build_sample_catalog() -> tuple[list[dict], dict[str, dict]]:
     """Build a safe, whitelisted catalog of all available labeled test audio samples on disk."""
     root = Path(__file__).resolve().parents[1]
     data_root = (root / "data").resolve()
+    examples_root = (root / "examples" / "audio").resolve()
+    allowed_roots = (data_root, examples_root)
     samples: list[dict] = []
     by_id: dict[str, dict] = {}
 
     def _register(entry: dict, full_path: Path):
         try:
             resolved = full_path.resolve()
-            resolved.relative_to(data_root)
         except Exception:
+            return
+        if not any(
+            resolved == allowed or allowed in resolved.parents
+            for allowed in allowed_roots
+        ):
             return
         if not resolved.is_file():
             return
@@ -417,14 +423,17 @@ def _build_sample_catalog() -> tuple[list[dict], dict[str, dict]]:
         by_id[sid] = entry
         samples.append(entry)
 
-    # 1. Quick Demo Samples (RAVDESS) - preserve original IDs for backward compatibility
+    # 1. Quick Demo Samples (bilingual EN + VI; works out-of-the-box on fresh clones via examples/audio/)
     demo_candidates = [
         {
             "id": "calm_male",
             "name": "Nam - Bình tĩnh (Actor 01 Calm)",
-            "path": "data/raw/RAVDESS/Actor_01/03-01-02-01-01-01-01.wav",
+            "paths": [
+                "data/raw/RAVDESS/Actor_01/03-01-02-01-01-01-01.wav",
+                "examples/audio/en_calm_demo.wav",
+            ],
             "category": "demo",
-            "category_label": "Demo nhanh (RAVDESS)",
+            "category_label": "Demo nhanh Song ngữ (VI + EN)",
             "language": "en",
             "expected": "CALM",
             "expected_stress": "normal",
@@ -434,9 +443,12 @@ def _build_sample_catalog() -> tuple[list[dict], dict[str, dict]]:
         {
             "id": "angry_male",
             "name": "Nam - Giận dữ (Actor 01 Angry)",
-            "path": "data/raw/RAVDESS/Actor_01/03-01-05-01-02-01-01.wav",
+            "paths": [
+                "data/raw/RAVDESS/Actor_01/03-01-05-01-02-01-01.wav",
+                "examples/audio/en_angry_demo.wav",
+            ],
             "category": "demo",
-            "category_label": "Demo nhanh (RAVDESS)",
+            "category_label": "Demo nhanh Song ngữ (VI + EN)",
             "language": "en",
             "expected": "HIGH_STRESS",
             "expected_stress": "stress",
@@ -446,19 +458,51 @@ def _build_sample_catalog() -> tuple[list[dict], dict[str, dict]]:
         {
             "id": "fearful_female",
             "name": "Nữ - Sợ hãi (Actor 02 Fearful)",
-            "path": "data/raw/RAVDESS/Actor_02/03-01-06-01-01-01-02.wav",
+            "paths": [
+                "data/raw/RAVDESS/Actor_02/03-01-06-01-01-01-02.wav",
+            ],
             "category": "demo",
-            "category_label": "Demo nhanh (RAVDESS)",
+            "category_label": "Demo nhanh Song ngữ (VI + EN)",
             "language": "en",
             "expected": "HIGH_STRESS",
             "expected_stress": "stress",
             "expected_emotion": None,
             "duration": 3.6,
         },
+        {
+            "id": "vi_happy_demo",
+            "name": "Tiếng Việt - Vui vẻ (ViSEC Demo)",
+            "paths": [
+                "examples/audio/vi_happy_demo.wav",
+            ],
+            "category": "demo",
+            "category_label": "Demo nhanh Song ngữ (VI + EN)",
+            "language": "vi",
+            "expected": "CALM",
+            "expected_stress": "normal",
+            "expected_emotion": "hap",
+            "duration": 3.6,
+        },
+        {
+            "id": "vi_angry_demo",
+            "name": "Tiếng Việt - Giận dữ (ViSEC Demo)",
+            "paths": [
+                "examples/audio/vi_angry_demo.wav",
+            ],
+            "category": "demo",
+            "category_label": "Demo nhanh Song ngữ (VI + EN)",
+            "language": "vi",
+            "expected": "HIGH_STRESS",
+            "expected_stress": "stress",
+            "expected_emotion": "ang",
+            "duration": 3.8,
+        },
     ]
     for s in demo_candidates:
-        rel = s.pop("path")
-        _register(s, root / rel)
+        rels = s.pop("paths")
+        chosen = next((root / rel for rel in rels if (root / rel).is_file()), None)
+        if chosen is not None:
+            _register(s, chosen)
 
     # 2. Bilingual Test Set (ViSEC Vietnamese Test + RAVDESS English Test)
     test_manifest_candidates = [
