@@ -1,0 +1,51 @@
+# Inference and API configuration. Paths are relative to the repository root.
+device: cpu # set cuda or cuda:0 to use a GPU
+sample_rate: 16000
+max_audio_seconds: 300.0
+
+# Optional MetricGAN+ speech denoiser (disabled by default to avoid unused startup memory)
+enable_enhancer: false
+metricgan_hub: speechbrain/metricgan-plus-voicebank
+metricgan_savedir: pretrained_models/metricgan-plus-voicebank
+
+ecapa_hub: speechbrain/spkrec-ecapa-voxceleb
+ecapa_savedir: pretrained_models/spkrec-ecapa-voxceleb
+
+# Priority Unified Multimodal Model (Whisper Audio Encoder + XLM-RoBERTa Text + 7D Acoustic GPU).
+# Automatically activated when the trained checkpoint exists; falls back seamlessly to separate emotion/stress models below otherwise.
+multimodal_checkpoint_path: results/multimodal_bilingual_gpu/1986/multimodal_classifier.pt
+enable_multimodal_ensemble: true
+# Optional dedicated Vietnamese ASR override (null = use checkpoint's native whisper_hub, e.g. openai/whisper-medium).
+# Note: vinai/PhoWhisper-base requires accepting the license on Hugging Face and setting HF_TOKEN.
+vi_asr_hub: null
+
+enable_emotion: true
+# PA1 emotion (xlsr-53, 58.40% acc / 57.98% F1) under-converged at 12 epochs vs bilingual_gpu (63.53% acc / 64.05% F1, 81.94% RAVDESS).
+# Uncomment below if you retrain PA1 emotion with more epochs or want to compare it directly:
+# emotion_pa1_checkpoint_path: results/emotion_bilingual_pa1_gpu/1986/emotion_classifier.pt
+emotion_gpu_checkpoint_path: results/emotion_bilingual_gpu/1986/emotion_classifier.pt
+emotion_checkpoint_path: results/emotion_visec_wav2vec2/1986/emotion_classifier.pt
+emotion_hub: speechbrain/emotion-recognition-wav2vec2-IEMOCAP
+emotion_savedir: pretrained_models/emotion-recognition-wav2vec2-IEMOCAP
+emotion_pymodule_file: custom_interface.py
+emotion_classname: CustomEncoderWav2vec2Classifier
+
+# Stress/arousal proxy inference: active PA1 Bilingual 4-emotion XLSR-53 GPU checkpoint (78.07% acc, 76.89% macro F1 on 935 bilingual samples).
+stress_pa1_checkpoint_path: results/stress_bilingual_pa1_gpu/1986/stress_classifier.pt
+stress_hparams: configs/hparams_train_visec_gpu.yaml
+stress_checkpoint_dir: results/stress_wav2vec2_visec_gpu/1986/save
+
+baseline_dir: data/baseline_profiles
+# Cross-emotion speaker verification threshold when user_id is explicitly claimed (0.50 separates
+# genuine speaker under high emotion [0.55-0.66] from impostors [<0.45] on RAVDESS).
+speaker_similarity_threshold: 0.50
+# Strict speaker threshold for calm check-in verification and multi-user auto-identification.
+speaker_identification_threshold: 0.70
+
+stress_threshold: 50.0
+high_stress_threshold: 70.0
+zscore_alert_threshold: 1.5
+
+# API resource protection limits
+max_concurrent_inferences: 2
+inference_timeout_seconds: 120.0

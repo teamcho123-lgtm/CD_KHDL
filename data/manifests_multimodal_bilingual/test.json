@@ -1,0 +1,6146 @@
+{
+  "visec_002_angry_00002": {
+    "wav": "data/raw/ViSEC/wav/visec_002_angry_00002.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      382.95001220703125,
+      64.43000030517578,
+      1.4630000591278076,
+      10.927200317382812,
+      12.859999656677246
+    ],
+    "transcript": "Về mà mình cũng đổ căng đảm."
+  },
+  "visec_007_neutral_00008": {
+    "wav": "data/raw/ViSEC/wav/visec_007_neutral_00008.wav",
+    "duration": 5.06,
+    "speaker_id": "visec_spk_007",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      190.49000549316406,
+      67.58000183105469,
+      2.052299976348877,
+      14.131999969482422,
+      5.900000095367432
+    ],
+    "transcript": "Cái mặt chị đẹp mà cái mỏ chị hổng quá Xong hết rồi Mở lĩnh của chị thôi đó"
+  },
+  "visec_014_happy_00027": {
+    "wav": "data/raw/ViSEC/wav/visec_014_happy_00027.wav",
+    "duration": 2.62,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      266.5899963378906,
+      71.30000305175781,
+      1.9865000247955322,
+      9.501199722290039,
+      9.899999618530273
+    ],
+    "transcript": "Đây là đồng tí. Đây là Đồng tý. Đây, đây là đông tí, đây, đây. Đây. Đây đây."
+  },
+  "visec_017_sad_00037": {
+    "wav": "data/raw/ViSEC/wav/visec_017_sad_00037.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_017",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      186.85000610351562,
+      62.16999816894531,
+      2.249000072479248,
+      15.593099594116211,
+      9.140000343322754
+    ],
+    "transcript": "Nó buông quá"
+  },
+  "visec_016_neutral_00040": {
+    "wav": "data/raw/ViSEC/wav/visec_016_neutral_00040.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      198.8699951171875,
+      54.9900016784668,
+      2.436800003051758,
+      11.2431001663208,
+      12.25
+    ],
+    "transcript": "Em muốn để Vin anh độc lập lựa chắc."
+  },
+  "visec_002_sad_00072": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_00072.wav",
+    "duration": 2.5,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      245.02999877929688,
+      39.29999923706055,
+      1.7920000553131104,
+      6.507900238037109,
+      18.190000534057617
+    ],
+    "transcript": "Thịt tình thì tôi cũng lỗi với mình."
+  },
+  "visec_006_sad_00079": {
+    "wav": "data/raw/ViSEC/wav/visec_006_sad_00079.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      355.94000244140625,
+      68.05999755859375,
+      3.3478000164031982,
+      14.661199569702148,
+      8.6899995803833
+    ],
+    "transcript": "Chứ khổ lắm nè"
+  },
+  "visec_014_happy_00154": {
+    "wav": "data/raw/ViSEC/wav/visec_014_happy_00154.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      277.8699951171875,
+      180.5800018310547,
+      3.693700075149536,
+      17.7721004486084,
+      2.359999895095825
+    ],
+    "transcript": "Kìt, kìt..."
+  },
+  "visec_039_angry_00158": {
+    "wav": "data/raw/ViSEC/wav/visec_039_angry_00158.wav",
+    "duration": 3.52,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      226.39999389648438,
+      75.55999755859375,
+      2.323499917984009,
+      12.072699546813965,
+      11.119999885559082
+    ],
+    "transcript": "Vậy thì dẹp hết, đổi đối tác ngay."
+  },
+  "visec_014_happy_00195": {
+    "wav": "data/raw/ViSEC/wav/visec_014_happy_00195.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      234.64999389648438,
+      47.97999954223633,
+      2.316999912261963,
+      13.384099960327148,
+      9.260000228881836
+    ],
+    "transcript": "Tuy con hạ quân đi xác, tí con hát quân di xác. Tí con, hạ con đi xá, tìm"
+  },
+  "visec_014_neutral_00220": {
+    "wav": "data/raw/ViSEC/wav/visec_014_neutral_00220.wav",
+    "duration": 2.4,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      156.4600067138672,
+      84.75,
+      3.039099931716919,
+      15.121600151062012,
+      5.829999923706055
+    ],
+    "transcript": "Dạ, thầy nói thế thì hoàn tục chúng."
+  },
+  "visec_062_happy_00249": {
+    "wav": "data/raw/ViSEC/wav/visec_062_happy_00249.wav",
+    "duration": 3.97,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      167.49000549316406,
+      58.130001068115234,
+      2.3926000595092773,
+      17.374300003051758,
+      5.920000076293945
+    ],
+    "transcript": "Sao mà anh thùng làm sao qua hãy mỹ nhân, thì theo một nhỏ mỹ dân kia."
+  },
+  "visec_058_neutral_00262": {
+    "wav": "data/raw/ViSEC/wav/visec_058_neutral_00262.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      201.17999267578125,
+      30.149999618530273,
+      1.853600025177002,
+      9.879300117492676,
+      14.5
+    ],
+    "transcript": "Ông cứ có như là, tui không giọt."
+  },
+  "visec_066_angry_00275": {
+    "wav": "data/raw/ViSEC/wav/visec_066_angry_00275.wav",
+    "duration": 2.18,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      139.07000732421875,
+      20.18000030517578,
+      2.194000005722046,
+      10.061699867248535,
+      13.890000343322754
+    ],
+    "transcript": "thì tôi cũng sẽ chơi bài ngựa với cô."
+  },
+  "visec_044_sad_00288": {
+    "wav": "data/raw/ViSEC/wav/visec_044_sad_00288.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      174.6199951171875,
+      56.439998626708984,
+      1.976099967956543,
+      9.589900016784668,
+      11.65999984741211
+    ],
+    "transcript": "Tài lập cối."
+  },
+  "visec_016_neutral_00300": {
+    "wav": "data/raw/ViSEC/wav/visec_016_neutral_00300.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      175.52999877929688,
+      38.029998779296875,
+      2.157900094985962,
+      9.98330020904541,
+      8.84000015258789
+    ],
+    "transcript": "Tả đạt không đúng chỗ. Tả tạt không được chỗ, tả đặt không đủ chỗ Tả là tả tát không"
+  },
+  "visec_070_sad_00309": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_00309.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      245.52999877929688,
+      148.97999572753906,
+      2.524899959564209,
+      15.7322998046875,
+      11.0600004196167
+    ],
+    "transcript": "Phụ bà này... Phụ mà lấy... Phu bà lấy."
+  },
+  "visec_016_sad_00318": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_00318.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      236.16000366210938,
+      67.62999725341797,
+      2.4200000762939453,
+      16.40679931640625,
+      10.800000190734863
+    ],
+    "transcript": "Dự làm cho anh ấy mất ngờ. Dự làng cho anh em đừng có. Dị làm cho em em đủ ngờ, Dự d"
+  },
+  "visec_074_happy_00345": {
+    "wav": "data/raw/ViSEC/wav/visec_074_happy_00345.wav",
+    "duration": 3.58,
+    "speaker_id": "visec_spk_074",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      207.14999389648438,
+      54.349998474121094,
+      2.1821000576019287,
+      10.449700355529785,
+      5.659999847412109
+    ],
+    "transcript": "Dạ, ông mà thông ra Tội Cao Sức Yêu"
+  },
+  "visec_044_angry_00360": {
+    "wav": "data/raw/ViSEC/wav/visec_044_angry_00360.wav",
+    "duration": 1.79,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      190.33999633789062,
+      50.34000015258789,
+      2.70770001411438,
+      18.48940086364746,
+      2.9800000190734863
+    ],
+    "transcript": "Tại sao mấy giám giết tao như vậy?"
+  },
+  "visec_081_neutral_00409": {
+    "wav": "data/raw/ViSEC/wav/visec_081_neutral_00409.wav",
+    "duration": 3.52,
+    "speaker_id": "visec_spk_081",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      121.13999938964844,
+      48.619998931884766,
+      2.766200065612793,
+      11.99489974975586,
+      9.649999618530273
+    ],
+    "transcript": "Hôm bữa, ông bữa ông có nói với bà 2 đã tìm được chỗ ở của Mùi phải không?"
+  },
+  "visec_014_neutral_00433": {
+    "wav": "data/raw/ViSEC/wav/visec_014_neutral_00433.wav",
+    "duration": 1.79,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      276.7200012207031,
+      83.9800033569336,
+      2.6196999549865723,
+      14.301899909973145,
+      -0.3400000035762787
+    ],
+    "transcript": "Ta sẽ trả tương."
+  },
+  "visec_070_sad_00456": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_00456.wav",
+    "duration": 1.92,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      215.99000549316406,
+      81.48999786376953,
+      2.6607000827789307,
+      16.177900314331055,
+      5.440000057220459
+    ],
+    "transcript": "Không phải vậy mà con."
+  },
+  "visec_014_angry_00491": {
+    "wav": "data/raw/ViSEC/wav/visec_014_angry_00491.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      300.3299865722656,
+      108.25,
+      2.7957000732421875,
+      14.168999671936035,
+      6.489999771118164
+    ],
+    "transcript": "làm cái gì mà sao lại nhiều thế."
+  },
+  "visec_072_happy_00513": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_00513.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      145.1699981689453,
+      54.5099983215332,
+      2.4939000606536865,
+      17.929100036621094,
+      3.75
+    ],
+    "transcript": "Ai là buồn ngắm?"
+  },
+  "visec_072_happy_00519": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_00519.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      271.67999267578125,
+      149.2100067138672,
+      2.0225000381469727,
+      12.267600059509277,
+      8.010000228881836
+    ],
+    "transcript": "Em xin à? Em xinh à?"
+  },
+  "visec_058_angry_00532": {
+    "wav": "data/raw/ViSEC/wav/visec_058_angry_00532.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      314.6400146484375,
+      119.0199966430664,
+      3.126199960708618,
+      10.532500267028809,
+      8.979999542236328
+    ],
+    "transcript": "Giờ muốn lên thú tội với bà cả, hay để tôi lên mế."
+  },
+  "visec_058_sad_00573": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_00573.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      120.11000061035156,
+      36.099998474121094,
+      2.958699941635132,
+      21.755699157714844,
+      3.7300000190734863
+    ],
+    "transcript": "Thôi mãi chị Phòng."
+  },
+  "visec_096_neutral_00612": {
+    "wav": "data/raw/ViSEC/wav/visec_096_neutral_00612.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      188.88999938964844,
+      25.309999465942383,
+      1.9759000539779663,
+      7.040900230407715,
+      12.65999984741211
+    ],
+    "transcript": "Anh bà lạp dồn"
+  },
+  "visec_081_neutral_00615": {
+    "wav": "data/raw/ViSEC/wav/visec_081_neutral_00615.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_081",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      121.91999816894531,
+      28.190000534057617,
+      2.810699939727783,
+      11.112000465393066,
+      9.880000114440918
+    ],
+    "transcript": "Thì ông cũng phải nấu sẵn nổi cơm vậy đó."
+  },
+  "visec_002_sad_00617": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_00617.wav",
+    "duration": 1.09,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      434.5400085449219,
+      37.130001068115234,
+      1.0846999883651733,
+      6.845099925994873,
+      18.309999465942383
+    ],
+    "transcript": "Công y sáng hôn, công y xa hôn."
+  },
+  "visec_098_neutral_00632": {
+    "wav": "data/raw/ViSEC/wav/visec_098_neutral_00632.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      135.52000427246094,
+      16.649999618530273,
+      1.711300015449524,
+      8.494600296020508,
+      11.039999961853027
+    ],
+    "transcript": "Ủa bảo à? Ủ bảo là... Ủi bảo hả? Ừ bảo... Ừ, bảo. Ừ."
+  },
+  "visec_072_neutral_00653": {
+    "wav": "data/raw/ViSEC/wav/visec_072_neutral_00653.wav",
+    "duration": 6.02,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      187.1699981689453,
+      64.05999755859375,
+      2.3069000244140625,
+      13.207300186157227,
+      8.890000343322754
+    ],
+    "transcript": "Anh đê ném 6 triệu tứ. Nếu mà anh làm cuộc đời em hứa thì anh đê em hành nắm."
+  },
+  "visec_014_sad_00672": {
+    "wav": "data/raw/ViSEC/wav/visec_014_sad_00672.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      288.260009765625,
+      83.16000366210938,
+      2.834199905395508,
+      13.046699523925781,
+      9.539999961853027
+    ],
+    "transcript": "thần đang trong lúc nóng vội"
+  },
+  "visec_006_happy_00674": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_00674.wav",
+    "duration": 3.53,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      335.19000244140625,
+      43.58000183105469,
+      1.9164999723434448,
+      11.20989990234375,
+      11.449999809265137
+    ],
+    "transcript": "Chắc quán phải đi ra bước nha"
+  },
+  "visec_014_happy_00693": {
+    "wav": "data/raw/ViSEC/wav/visec_014_happy_00693.wav",
+    "duration": 4.86,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      228.47999572753906,
+      78.18000030517578,
+      2.4814000129699707,
+      13.918100357055664,
+      5.96999979019165
+    ],
+    "transcript": "Câu đúng là ở nhà chân châu nhiều, chả biết cái đất gì"
+  },
+  "visec_006_neutral_00739": {
+    "wav": "data/raw/ViSEC/wav/visec_006_neutral_00739.wav",
+    "duration": 3.14,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      315.0899963378906,
+      77.87000274658203,
+      1.6597000360488892,
+      11.876399993896484,
+      12.550000190734863
+    ],
+    "transcript": "con mấy cái loài mà để nó ra, đầu tiên nó phải chá hơn nha"
+  },
+  "visec_002_angry_00755": {
+    "wav": "data/raw/ViSEC/wav/visec_002_angry_00755.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      340.739990234375,
+      77.7300033569336,
+      2.416300058364868,
+      12.464300155639648,
+      10.449999809265137
+    ],
+    "transcript": "Quay lưng mở mặt tui đau đớt ơn hợp trong tiền."
+  },
+  "visec_007_neutral_00784": {
+    "wav": "data/raw/ViSEC/wav/visec_007_neutral_00784.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_007",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      188.83999633789062,
+      45.41999816894531,
+      2.0973000526428223,
+      12.292400360107422,
+      9.470000267028809
+    ],
+    "transcript": "đầu tiên bước ra đời có người dạy"
+  },
+  "visec_072_neutral_00829": {
+    "wav": "data/raw/ViSEC/wav/visec_072_neutral_00829.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      160.35000610351562,
+      38.36000061035156,
+      1.913100004196167,
+      15.158499717712402,
+      6.71999979019165
+    ],
+    "transcript": "Anh đã làm rất nhiều cố gãy Ngà. Anh đã lạm rất nhiều cô gãy Nga. Anh làm rất mọi cố giả Ngà"
+  },
+  "visec_044_happy_00845": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_00845.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      246.5500030517578,
+      43.279998779296875,
+      1.565600037574768,
+      7.856299877166748,
+      14.649999618530273
+    ],
+    "transcript": "Chẳng lẽ mẹ con mà nó không nói chuyện được sao?"
+  },
+  "visec_066_neutral_00850": {
+    "wav": "data/raw/ViSEC/wav/visec_066_neutral_00850.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      167.2899932861328,
+      19.690000534057617,
+      2.1500000953674316,
+      8.941800117492676,
+      13.579999923706055
+    ],
+    "transcript": "Công ty mình vừa mới nhận được thông tin có một tập đoàn rất lợi."
+  },
+  "visec_003_sad_00851": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_00851.wav",
+    "duration": 1.09,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      169.69000244140625,
+      14.739999771118164,
+      2.270900011062622,
+      15.658100128173828,
+      9.75
+    ],
+    "transcript": "Chẳng tự bây giờ."
+  },
+  "visec_003_happy_00856": {
+    "wav": "data/raw/ViSEC/wav/visec_003_happy_00856.wav",
+    "duration": 2.69,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      202.52999877929688,
+      28.299999237060547,
+      1.465999960899353,
+      7.814499855041504,
+      14.130000114440918
+    ],
+    "transcript": "Em muốn tốt tin là..."
+  },
+  "visec_072_angry_00870": {
+    "wav": "data/raw/ViSEC/wav/visec_072_angry_00870.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      211.91000366210938,
+      105.06999969482422,
+      1.4772000312805176,
+      15.922599792480469,
+      11.75
+    ],
+    "transcript": "Lạng lệnh liên quan 50 triệu đất."
+  },
+  "visec_002_neutral_00914": {
+    "wav": "data/raw/ViSEC/wav/visec_002_neutral_00914.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      264.69000244140625,
+      46.689998626708984,
+      2.128499984741211,
+      7.92110013961792,
+      15.59000015258789
+    ],
+    "transcript": "Thôi mình về gặp má đi."
+  },
+  "visec_003_sad_00920": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_00920.wav",
+    "duration": 2.05,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      221.14999389648438,
+      41.380001068115234,
+      1.5719000101089478,
+      7.54580020904541,
+      9.65999984741211
+    ],
+    "transcript": "Nào em cũng nghĩ là sẽ có nhiều tiền."
+  },
+  "visec_109_sad_00928": {
+    "wav": "data/raw/ViSEC/wav/visec_109_sad_00928.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_109",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      226.1699981689453,
+      50.45000076293945,
+      0.9086999893188477,
+      10.825699806213379,
+      14.180000305175781
+    ],
+    "transcript": "nhạy dạy."
+  },
+  "visec_002_neutral_00955": {
+    "wav": "data/raw/ViSEC/wav/visec_002_neutral_00955.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      254.97000122070312,
+      64.61000061035156,
+      2.62280011177063,
+      14.8548002243042,
+      12.369999885559082
+    ],
+    "transcript": "Cho nên là mới tính chuyện báo thu."
+  },
+  "visec_111_angry_00977": {
+    "wav": "data/raw/ViSEC/wav/visec_111_angry_00977.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      244.91000366210938,
+      86.08000183105469,
+      3.182800054550171,
+      17.672100067138672,
+      7.369999885559082
+    ],
+    "transcript": "Có khi còn không cứu được tín mạng nữa đó. Có khi không cứ đều tín màng nữa nữa đó, có khi còn khong cứu"
+  },
+  "visec_002_neutral_00978": {
+    "wav": "data/raw/ViSEC/wav/visec_002_neutral_00978.wav",
+    "duration": 2.43,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      200.35000610351562,
+      85.0999984741211,
+      2.526099920272827,
+      13.910900115966797,
+      9.039999961853027
+    ],
+    "transcript": "Hổng chuồng em sẽ giúp cho chị được đó."
+  },
+  "visec_066_happy_01006": {
+    "wav": "data/raw/ViSEC/wav/visec_066_happy_01006.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      158.52999877929688,
+      25.5,
+      2.24399995803833,
+      8.012800216674805,
+      11.65999984741211
+    ],
+    "transcript": "Tại Việt Nam lấy thầy cô chứ."
+  },
+  "visec_096_angry_01033": {
+    "wav": "data/raw/ViSEC/wav/visec_096_angry_01033.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      314.760009765625,
+      95.22000122070312,
+      3.7076001167297363,
+      11.685199737548828,
+      8.65999984741211
+    ],
+    "transcript": "Nếu ta không biết chiến xấu, nếu ta có biết chiển xấu thì nếu đuổi bình dịch, nỗi người ta không có"
+  },
+  "visec_016_sad_01041": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_01041.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      183.36000061035156,
+      65.54000091552734,
+      3.3924999237060547,
+      13.596099853515625,
+      6.139999866485596
+    ],
+    "transcript": "em nghe em ngờ em ngào em ngồi em ngại em ngay em ngủ em ngươi em ngàn em ngài em ngì ngàn"
+  },
+  "visec_003_sad_01072": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_01072.wav",
+    "duration": 2.75,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      225.69000244140625,
+      69.37000274658203,
+      1.6125999689102173,
+      8.6943998336792,
+      9.75
+    ],
+    "transcript": "phải lấy được một thằng nào để có nhiều tiên."
+  },
+  "visec_098_angry_01083": {
+    "wav": "data/raw/ViSEC/wav/visec_098_angry_01083.wav",
+    "duration": 8.51,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      172.1699981689453,
+      39.7599983215332,
+      1.78410005569458,
+      7.899400234222412,
+      12.539999961853027
+    ],
+    "transcript": "Ôi dồi, ôi, mày hại tao rồi, mày có biết không? Thà mày giết tao đi còn hơn cho mày để tao sống như thế"
+  },
+  "visec_039_neutral_01088": {
+    "wav": "data/raw/ViSEC/wav/visec_039_neutral_01088.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      202.7899932861328,
+      53.880001068115234,
+      2.4941999912261963,
+      9.229999542236328,
+      11.050000190734863
+    ],
+    "transcript": "hay là cả hai người không có lòng tình với nhau."
+  },
+  "visec_002_sad_01093": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_01093.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      368.2900085449219,
+      91.81999969482422,
+      2.6679999828338623,
+      12.313300132751465,
+      9.8100004196167
+    ],
+    "transcript": "Cái tim đầu mày đã biết hết mọi chuyện."
+  },
+  "visec_016_neutral_01111": {
+    "wav": "data/raw/ViSEC/wav/visec_016_neutral_01111.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      153.25999450683594,
+      34.790000915527344,
+      3.1398000717163086,
+      13.728699684143066,
+      8.600000381469727
+    ],
+    "transcript": "Anh cảm thấy vương đoái."
+  },
+  "visec_111_sad_01149": {
+    "wav": "data/raw/ViSEC/wav/visec_111_sad_01149.wav",
+    "duration": 3.14,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      225.3800048828125,
+      64.3499984741211,
+      2.09089994430542,
+      16.40410041809082,
+      9.489999771118164
+    ],
+    "transcript": "Một lần sau đây, em của các cô cũng tưởng phá thai rất nhiều lần."
+  },
+  "visec_002_sad_01154": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_01154.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      391.3399963378906,
+      46.13999938964844,
+      1.0393999814987183,
+      9.584400177001953,
+      15.220000267028809
+    ],
+    "transcript": "Cho là lỗi làm của mình."
+  },
+  "visec_072_neutral_01155": {
+    "wav": "data/raw/ViSEC/wav/visec_072_neutral_01155.wav",
+    "duration": 3.05,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      186.92999267578125,
+      70.7699966430664,
+      2.4992001056671143,
+      13.068400382995605,
+      9.979999542236328
+    ],
+    "transcript": "Anh gây ném sọ chìu tứ Nếu mà anh..."
+  },
+  "visec_114_angry_01159": {
+    "wav": "data/raw/ViSEC/wav/visec_114_angry_01159.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_114",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      343.0,
+      91.91999816894531,
+      2.8132998943328857,
+      13.109199523925781,
+      5.050000190734863
+    ],
+    "transcript": "Cái gì là ngốc Mỹ kè nên sửa đổi."
+  },
+  "visec_062_happy_01173": {
+    "wav": "data/raw/ViSEC/wav/visec_062_happy_01173.wav",
+    "duration": 6.02,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      184.50999450683594,
+      68.37000274658203,
+      2.8640999794006348,
+      15.396300315856934,
+      7.190000057220459
+    ],
+    "transcript": "Cô với là Hà bị ép dọng rồi, đàn ông mà, vô thang máy bị ép giọng."
+  },
+  "visec_006_neutral_01198": {
+    "wav": "data/raw/ViSEC/wav/visec_006_neutral_01198.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      343.1199951171875,
+      54.34000015258789,
+      2.819700002670288,
+      13.340399742126465,
+      11.399999618530273
+    ],
+    "transcript": "đu văn chiến giữ ra"
+  },
+  "visec_039_happy_01208": {
+    "wav": "data/raw/ViSEC/wav/visec_039_happy_01208.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      163.9199981689453,
+      21.979999542236328,
+      1.8381999731063843,
+      10.242199897766113,
+      11.420000076293945
+    ],
+    "transcript": "hoa hồng tặng dỡ với tặn mẹ cái gì?"
+  },
+  "visec_044_neutral_01215": {
+    "wav": "data/raw/ViSEC/wav/visec_044_neutral_01215.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      233.5399932861328,
+      65.12999725341797,
+      3.5455000400543213,
+      21.71339988708496,
+      4.46999979019165
+    ],
+    "transcript": "Con muốn gì nói thêm vậy?"
+  },
+  "visec_117_happy_01238": {
+    "wav": "data/raw/ViSEC/wav/visec_117_happy_01238.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_117",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      239.50999450683594,
+      117.9000015258789,
+      2.309499979019165,
+      14.00059986114502,
+      7.869999885559082
+    ],
+    "transcript": "em tự tìm rằng em sẽ làm review đó."
+  },
+  "visec_109_sad_01245": {
+    "wav": "data/raw/ViSEC/wav/visec_109_sad_01245.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_109",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      242.4499969482422,
+      64.62000274658203,
+      1.673799991607666,
+      11.344599723815918,
+      15.760000228881836
+    ],
+    "transcript": "Mà em chăm hát"
+  },
+  "visec_016_sad_01247": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_01247.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      172.8300018310547,
+      50.099998474121094,
+      5.211400032043457,
+      14.341500282287598,
+      6.110000133514404
+    ],
+    "transcript": "Sạn giày của em vẫn chưa đổ."
+  },
+  "visec_096_angry_01256": {
+    "wav": "data/raw/ViSEC/wav/visec_096_angry_01256.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      360.3699951171875,
+      97.66000366210938,
+      2.780100107192993,
+      13.058899879455566,
+      10.010000228881836
+    ],
+    "transcript": "Mày thừa lúc thằng 3500 có nhé."
+  },
+  "visec_058_neutral_01271": {
+    "wav": "data/raw/ViSEC/wav/visec_058_neutral_01271.wav",
+    "duration": 2.75,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      121.19000244140625,
+      29.309999465942383,
+      2.8454999923706055,
+      16.818199157714844,
+      6.949999809265137
+    ],
+    "transcript": "Ra cho tao thấy, đẳng tao đu tiện cho massage."
+  },
+  "visec_014_angry_01292": {
+    "wav": "data/raw/ViSEC/wav/visec_014_angry_01292.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      331.0,
+      105.04000091552734,
+      1.361199975013733,
+      8.085100173950195,
+      11.4399995803833
+    ],
+    "transcript": "Chỉ có một tên giá công đặc. Chỉ còn một tây giá con đặc, chứ không được. Chứ không đặc! Ch"
+  },
+  "visec_120_angry_01314": {
+    "wav": "data/raw/ViSEC/wav/visec_120_angry_01314.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_120",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      143.32000732421875,
+      40.9900016784668,
+      4.117099761962891,
+      10.888699531555176,
+      8.630000114440918
+    ],
+    "transcript": "Cậu có ní bà động thổ đó cậu hay?"
+  },
+  "visec_072_neutral_01486": {
+    "wav": "data/raw/ViSEC/wav/visec_072_neutral_01486.wav",
+    "duration": 3.14,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      173.7100067138672,
+      57.06999969482422,
+      2.7032999992370605,
+      16.539100646972656,
+      7.579999923706055
+    ],
+    "transcript": "Thì nó phải ngại lên tâm, chín phê bài."
+  },
+  "visec_058_neutral_01508": {
+    "wav": "data/raw/ViSEC/wav/visec_058_neutral_01508.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      171.61000061035156,
+      21.110000610351562,
+      2.4086999893188477,
+      9.201199531555176,
+      14.109999656677246
+    ],
+    "transcript": "Mình dày nó đồ ba câu quá là đủ."
+  },
+  "visec_039_neutral_01509": {
+    "wav": "data/raw/ViSEC/wav/visec_039_neutral_01509.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      161.69000244140625,
+      28.270000457763672,
+      2.178499937057495,
+      9.33180046081543,
+      10.449999809265137
+    ],
+    "transcript": "Y con lạng sao? Y con làng sao. Y con làm sao?"
+  },
+  "visec_003_happy_01530": {
+    "wav": "data/raw/ViSEC/wav/visec_003_happy_01530.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      184.0800018310547,
+      114.33999633789062,
+      4.94980001449585,
+      16.542299270629883,
+      7.5
+    ],
+    "transcript": "Nên là kinh thích, Nên kêu hả?"
+  },
+  "visec_016_happy_01559": {
+    "wav": "data/raw/ViSEC/wav/visec_016_happy_01559.wav",
+    "duration": 1.15,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      197.4199981689453,
+      30.829999923706055,
+      1.8220000267028809,
+      11.437199592590332,
+      13.869999885559082
+    ],
+    "transcript": "là lòng hương à?"
+  },
+  "visec_070_sad_01574": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_01574.wav",
+    "duration": 2.18,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      268.9599914550781,
+      99.70999908447266,
+      2.406599998474121,
+      11.82450008392334,
+      8.75
+    ],
+    "transcript": "Bộ chuyện không phải như con nghĩ đâu Phúc."
+  },
+  "visec_096_sad_01578": {
+    "wav": "data/raw/ViSEC/wav/visec_096_sad_01578.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      294.7300109863281,
+      67.48999786376953,
+      2.0592000484466553,
+      11.491499900817871,
+      12.380000114440918
+    ],
+    "transcript": "Nó còn sao? Nó cũng sao?"
+  },
+  "visec_062_angry_01584": {
+    "wav": "data/raw/ViSEC/wav/visec_062_angry_01584.wav",
+    "duration": 5.57,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      236.1999969482422,
+      135.3000030517578,
+      3.0004000663757324,
+      18.835599899291992,
+      4.940000057220459
+    ],
+    "transcript": "Những con ngầu này mà ta không hiểu tại sao là có những người mà tin mà xí mê đó, cái kiểu mà vô tri"
+  },
+  "visec_072_happy_01586": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_01586.wav",
+    "duration": 1.73,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      184.42999267578125,
+      42.34000015258789,
+      2.019200086593628,
+      14.350099563598633,
+      9.520000457763672
+    ],
+    "transcript": "Mà cửa chanh vô vỡi Mà cười chanh bố vỳ Mà kỳa chánh vô m�"
+  },
+  "visec_044_sad_01593": {
+    "wav": "data/raw/ViSEC/wav/visec_044_sad_01593.wav",
+    "duration": 4.8,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      215.16000366210938,
+      73.08999633789062,
+      3.4790000915527344,
+      17.26289939880371,
+      5.949999809265137
+    ],
+    "transcript": "Nó điên mươi mục để em mà nó không về Em lo cho nó, đó anh thấy không?"
+  },
+  "visec_058_sad_01595": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_01595.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      451.0899963378906,
+      85.08000183105469,
+      1.2457000017166138,
+      11.117500305175781,
+      12.239999771118164
+    ],
+    "transcript": "Tửa, tửa mà tao không nói đâu."
+  },
+  "visec_044_happy_01623": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_01623.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      241.77000427246094,
+      54.29999923706055,
+      2.3127999305725098,
+      10.303999900817871,
+      11.420000076293945
+    ],
+    "transcript": "Vì muốn thai đổi cho nó mới Vì muốn thai độ cho nó new Vì mốn thay đổi để cho nó mới Vì h"
+  },
+  "visec_111_angry_01628": {
+    "wav": "data/raw/ViSEC/wav/visec_111_angry_01628.wav",
+    "duration": 4.03,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      202.75,
+      78.19999694824219,
+      1.5772000551223755,
+      9.694499969482422,
+      10.319999694824219
+    ],
+    "transcript": "Em gái hãy cô quá liệu lĩnh, thay hơn ba tháng."
+  },
+  "visec_117_happy_01631": {
+    "wav": "data/raw/ViSEC/wav/visec_117_happy_01631.wav",
+    "duration": 5.18,
+    "speaker_id": "visec_spk_117",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      253.61000061035156,
+      50.66999816894531,
+      1.9129999876022339,
+      11.633199691772461,
+      9.65999984741211
+    ],
+    "transcript": "Dạ thưa anh, với vị trí marketing thì em thấy rằng em đã đầy đủ kinh nghiệm từ khi ra trường đến nay à."
+  },
+  "visec_003_happy_01633": {
+    "wav": "data/raw/ViSEC/wav/visec_003_happy_01633.wav",
+    "duration": 1.79,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      193.7100067138672,
+      51.11000061035156,
+      3.702899932861328,
+      16.66670036315918,
+      3.7699999809265137
+    ],
+    "transcript": "thì tất cả mọi thứ vẫn ở đây."
+  },
+  "visec_006_happy_01644": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_01644.wav",
+    "duration": 9.54,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      322.0199890136719,
+      49.560001373291016,
+      1.4728000164031982,
+      13.107600212097168,
+      10.649999618530273
+    ],
+    "transcript": "bào ra mộng mọng cho mọi người ưa với cả nước mắm, giá vị cho mỗi người ăn bánh cơm cũng được"
+  },
+  "visec_120_angry_01654": {
+    "wav": "data/raw/ViSEC/wav/visec_120_angry_01654.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_120",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      149.7899932861328,
+      30.260000228881836,
+      3.70169997215271,
+      8.954400062561035,
+      8.40999984741211
+    ],
+    "transcript": "Cậu cũng nghe tôi nói rồi đúng không? Cậou cũng nghen tôi nói là đúng hông? Cô cũng nghet tôi nói rè"
+  },
+  "visec_120_angry_01695": {
+    "wav": "data/raw/ViSEC/wav/visec_120_angry_01695.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_120",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      146.38999938964844,
+      30.489999771118164,
+      4.041500091552734,
+      9.620100021362305,
+      8.430000305175781
+    ],
+    "transcript": "Mà tôi có bây giờ tham ẩm. Mà tui có bởi lẽ tham mỏng? Mà tụi có g"
+  },
+  "visec_058_angry_01722": {
+    "wav": "data/raw/ViSEC/wav/visec_058_angry_01722.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      131.69000244140625,
+      81.36000061035156,
+      4.62060022354126,
+      17.70870018005371,
+      4.909999847412109
+    ],
+    "transcript": "Mà làm gì trong này mở rí không ra vậy?"
+  },
+  "visec_044_angry_01758": {
+    "wav": "data/raw/ViSEC/wav/visec_044_angry_01758.wav",
+    "duration": 3.01,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      263.4599914550781,
+      69.2699966430664,
+      1.180899977684021,
+      7.783999919891357,
+      15.869999885559082
+    ],
+    "transcript": "Con em đã nói đúng mà khói quá trời luôn gì."
+  },
+  "visec_006_happy_01791": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_01791.wav",
+    "duration": 2.5,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      283.5799865722656,
+      56.58000183105469,
+      2.121000051498413,
+      14.225199699401855,
+      9.609999656677246
+    ],
+    "transcript": "Vân kiểm quảnh nhà nhan vân anh nhé!"
+  },
+  "visec_074_neutral_01814": {
+    "wav": "data/raw/ViSEC/wav/visec_074_neutral_01814.wav",
+    "duration": 1.09,
+    "speaker_id": "visec_spk_074",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      167.5399932861328,
+      16.850000381469727,
+      3.377700090408325,
+      13.506099700927734,
+      6.929999828338623
+    ],
+    "transcript": "trong mặt mẹ trong mạng mẹ."
+  },
+  "visec_002_sad_01821": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_01821.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      264.4700012207031,
+      39.369998931884766,
+      1.9952000379562378,
+      5.832099914550781,
+      16.270000457763672
+    ],
+    "transcript": "khó mà quay lại được với nhau."
+  },
+  "visec_111_neutral_01835": {
+    "wav": "data/raw/ViSEC/wav/visec_111_neutral_01835.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      227.5,
+      36.880001068115234,
+      2.0604000091552734,
+      18.974300384521484,
+      8.6899995803833
+    ],
+    "transcript": "Hùng giữ tình trí của tàu đá hùng giữa tàa hùng dưới tàan hùng đá, hùng"
+  },
+  "visec_072_angry_01876": {
+    "wav": "data/raw/ViSEC/wav/visec_072_angry_01876.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      262.6499938964844,
+      70.51000213623047,
+      1.7898999452590942,
+      12.764200210571289,
+      11.84000015258789
+    ],
+    "transcript": "Cùng ơi, cùng sái thôi. Cùng sải thôi."
+  },
+  "visec_002_happy_01929": {
+    "wav": "data/raw/ViSEC/wav/visec_002_happy_01929.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      130.74000549316406,
+      48.15999984741211,
+      2.019200086593628,
+      16.955900192260742,
+      10.0600004196167
+    ],
+    "transcript": "ĐẳNG"
+  },
+  "visec_114_neutral_01975": {
+    "wav": "data/raw/ViSEC/wav/visec_114_neutral_01975.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_114",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      220.27999877929688,
+      55.15999984741211,
+      2.2353999614715576,
+      15.361700057983398,
+      7.579999923706055
+    ],
+    "transcript": "Dẫn gì dị bù là vệ, nó kí là tạm."
+  },
+  "visec_070_sad_01976": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_01976.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      370.19000244140625,
+      95.86000061035156,
+      1.9523999691009521,
+      10.464500427246094,
+      11.489999771118164
+    ],
+    "transcript": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+  },
+  "visec_096_sad_01999": {
+    "wav": "data/raw/ViSEC/wav/visec_096_sad_01999.wav",
+    "duration": 2.69,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      255.33999633789062,
+      57.349998474121094,
+      2.0048000812530518,
+      10.023599624633789,
+      12.579999923706055
+    ],
+    "transcript": "Đi giữ xin xin, weo weo, không có ngay hạnh."
+  },
+  "visec_098_sad_02000": {
+    "wav": "data/raw/ViSEC/wav/visec_098_sad_02000.wav",
+    "duration": 3.01,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      107.83999633789062,
+      21.65999984741211,
+      5.240300178527832,
+      19.72410011291504,
+      4.679999828338623
+    ],
+    "transcript": "nhưng bây giờ cô sự nó như thế này rồi."
+  },
+  "visec_111_neutral_02004": {
+    "wav": "data/raw/ViSEC/wav/visec_111_neutral_02004.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      221.55999755859375,
+      45.220001220703125,
+      3.9951000213623047,
+      21.013200759887695,
+      5.920000076293945
+    ],
+    "transcript": "Tôi không nghĩ đây là một tin dư."
+  },
+  "visec_014_neutral_02010": {
+    "wav": "data/raw/ViSEC/wav/visec_014_neutral_02010.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      272.54998779296875,
+      83.05999755859375,
+      3.062000036239624,
+      16.990999221801758,
+      3.3299999237060547
+    ],
+    "transcript": "Đãi bán quan chế thực mục sở đi."
+  },
+  "visec_058_sad_02012": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_02012.wav",
+    "duration": 2.62,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      251.8800048828125,
+      30.68000030517578,
+      3.0064001083374023,
+      11.922900199890137,
+      8.869999885559082
+    ],
+    "transcript": "Không đâu, nói với Má Từng không... Không đâu. Nó với Mạ Từng..."
+  },
+  "visec_003_sad_02034": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_02034.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      213.17999267578125,
+      56.2400016784668,
+      1.9778000116348267,
+      11.597000122070312,
+      9.479999542236328
+    ],
+    "transcript": "nhưng ngay cả kia người đã khổ canh nhất."
+  },
+  "visec_058_sad_02047": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_02047.wav",
+    "duration": 2.11,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      178.00999450683594,
+      62.849998474121094,
+      3.572000026702881,
+      16.952899932861328,
+      5.710000038146973
+    ],
+    "transcript": "Còn chưa hiểu hát cuộc sống của má dạy."
+  },
+  "visec_039_sad_02100": {
+    "wav": "data/raw/ViSEC/wav/visec_039_sad_02100.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      156.92999267578125,
+      27.719999313354492,
+      3.3564999103546143,
+      14.512100219726562,
+      8.84000015258789
+    ],
+    "transcript": "và có nhân sở tối thang của phụng nào."
+  },
+  "visec_096_sad_02118": {
+    "wav": "data/raw/ViSEC/wav/visec_096_sad_02118.wav",
+    "duration": 1.22,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      321.3500061035156,
+      41.0,
+      2.220099925994873,
+      11.414400100708008,
+      12.869999885559082
+    ],
+    "transcript": "Mà mù gặp nó Mà mua mua gặpt nó Má mua mùg gặpl nó Mả mùng gặ"
+  },
+  "visec_002_angry_02119": {
+    "wav": "data/raw/ViSEC/wav/visec_002_angry_02119.wav",
+    "duration": 1.73,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      273.69000244140625,
+      61.02000045776367,
+      2.604300022125244,
+      14.980799674987793,
+      9.460000038146973
+    ],
+    "transcript": "Nhưng kể từ ngày anh ta nhấn tâm."
+  },
+  "visec_066_neutral_02134": {
+    "wav": "data/raw/ViSEC/wav/visec_066_neutral_02134.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      128.67999267578125,
+      45.59000015258789,
+      4.0920000076293945,
+      18.671199798583984,
+      6.71999979019165
+    ],
+    "transcript": "Tì còn như công sức của anh em mình đột sống sống bởi bệ hết."
+  },
+  "visec_003_happy_02149": {
+    "wav": "data/raw/ViSEC/wav/visec_003_happy_02149.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      222.50999450683594,
+      23.200000762939453,
+      1.5879000425338745,
+      7.759699821472168,
+      11.520000457763672
+    ],
+    "transcript": "Dù sao, anh có giúp em không?"
+  },
+  "visec_016_sad_02161": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_02161.wav",
+    "duration": 1.15,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      207.72999572753906,
+      57.880001068115234,
+      2.746000051498413,
+      7.691699981689453,
+      9.020000457763672
+    ],
+    "transcript": "Mỗi người, mỗi người."
+  },
+  "visec_098_angry_02163": {
+    "wav": "data/raw/ViSEC/wav/visec_098_angry_02163.wav",
+    "duration": 2.69,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      204.74000549316406,
+      50.560001373291016,
+      2.327899932861328,
+      10.860799789428711,
+      10.430000305175781
+    ],
+    "transcript": "Đến ra đường người ta còn trả giám rồi bảo tôi đi gặp nó."
+  },
+  "visec_014_angry_02226": {
+    "wav": "data/raw/ViSEC/wav/visec_014_angry_02226.wav",
+    "duration": 3.97,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      340.0199890136719,
+      92.26000213623047,
+      2.72979998588562,
+      12.996199607849121,
+      6.559999942779541
+    ],
+    "transcript": "Chính đi vậy, mù phạm và cái tội cho vậy nặng lại."
+  },
+  "visec_062_angry_02235": {
+    "wav": "data/raw/ViSEC/wav/visec_062_angry_02235.wav",
+    "duration": 2.57,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      212.10000610351562,
+      84.76000213623047,
+      3.2339000701904297,
+      16.388200759887695,
+      4.929999828338623
+    ],
+    "transcript": "Mà người ta, người ta đang đi khách không màu mà ta hả?"
+  },
+  "visec_039_happy_02240": {
+    "wav": "data/raw/ViSEC/wav/visec_039_happy_02240.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      227.52999877929688,
+      108.3499984741211,
+      3.0030999183654785,
+      14.074999809265137,
+      9.59000015258789
+    ],
+    "transcript": "Vậy cưng quá con ha Còn..."
+  },
+  "visec_003_sad_02268": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_02268.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      179.6300048828125,
+      60.68000030517578,
+      2.5924999713897705,
+      9.656399726867676,
+      8.029999732971191
+    ],
+    "transcript": "Khi chạy lưu nhanh khai, Khi trị lươn em khai. Khi chỉ lươi nhanH, K"
+  },
+  "visec_066_happy_02292": {
+    "wav": "data/raw/ViSEC/wav/visec_066_happy_02292.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      158.52999877929688,
+      25.5,
+      2.24399995803833,
+      8.012800216674805,
+      11.65999984741211
+    ],
+    "transcript": "Tại biết Nam lấy thầy cô chứ?"
+  },
+  "visec_058_angry_02299": {
+    "wav": "data/raw/ViSEC/wav/visec_058_angry_02299.wav",
+    "duration": 2.69,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      228.38999938964844,
+      126.94000244140625,
+      3.272599935531616,
+      16.553600311279297,
+      6.090000152587891
+    ],
+    "transcript": "Ông ăn sáng ăn bớt như vậy, cuối đó mà chị nói hả?"
+  },
+  "visec_114_neutral_02352": {
+    "wav": "data/raw/ViSEC/wav/visec_114_neutral_02352.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_114",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      240.9199981689453,
+      61.959999084472656,
+      1.87909996509552,
+      14.059300422668457,
+      6.079999923706055
+    ],
+    "transcript": "Và chỉ rất cảm ơn lòng quyết tâm của em."
+  },
+  "visec_014_sad_02394": {
+    "wav": "data/raw/ViSEC/wav/visec_014_sad_02394.wav",
+    "duration": 5.18,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      166.41000366210938,
+      101.43000030517578,
+      2.615299940109253,
+      14.851900100708008,
+      4.699999809265137
+    ],
+    "transcript": "Dạ, thế mà thầy gọi là lúc lót, dạ, thầY nói thế thì hoàn tục chúng."
+  },
+  "visec_044_angry_02407": {
+    "wav": "data/raw/ViSEC/wav/visec_044_angry_02407.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      164.5399932861328,
+      133.17999267578125,
+      5.875400066375732,
+      17.27359962463379,
+      2.1700000762939453
+    ],
+    "transcript": "Tao nói một tiếng là ta còn là sự với mày."
+  },
+  "visec_072_happy_02417": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_02417.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      170.4199981689453,
+      27.68000030517578,
+      1.511299967765808,
+      6.634699821472168,
+      18.25
+    ],
+    "transcript": "I knew I'm the one who's the one I'm in love with. I knew you were the one. I know you're the one that I'm not. I thought"
+  },
+  "visec_098_neutral_02422": {
+    "wav": "data/raw/ViSEC/wav/visec_098_neutral_02422.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      171.63999938964844,
+      46.20000076293945,
+      2.3094000816345215,
+      11.76140022277832,
+      9.630000114440918
+    ],
+    "transcript": "Cháu có điều gì xơ xuất? Cháo có điều là gì xưa xuất Cháy có điều có gì xer xuất"
+  },
+  "visec_098_neutral_02453": {
+    "wav": "data/raw/ViSEC/wav/visec_098_neutral_02453.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      128.27000427246094,
+      24.399999618530273,
+      2.5434999465942383,
+      16.136999130249023,
+      5.53000020980835
+    ],
+    "transcript": "Từ trước đến nay thì Từ chốt đến nay, thì Tụ chốt bây nay thì"
+  },
+  "visec_014_happy_02467": {
+    "wav": "data/raw/ViSEC/wav/visec_014_happy_02467.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      148.41000366210938,
+      58.33000183105469,
+      3.6194000244140625,
+      19.56879997253418,
+      3.0799999237060547
+    ],
+    "transcript": "Tôi mới được hỡ."
+  },
+  "visec_117_happy_02502": {
+    "wav": "data/raw/ViSEC/wav/visec_117_happy_02502.wav",
+    "duration": 3.58,
+    "speaker_id": "visec_spk_117",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      244.5500030517578,
+      61.81999969482422,
+      2.1705000400543213,
+      12.307100296020508,
+      10.199999809265137
+    ],
+    "transcript": "Nếu như mình chăm chỉ, mình lập kế hoạch chính xác để chất chẳng sẽ thành công."
+  },
+  "visec_044_happy_02503": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_02503.wav",
+    "duration": 2.24,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      275.19000244140625,
+      53.220001220703125,
+      1.2110999822616577,
+      9.012700080871582,
+      14.770000457763672
+    ],
+    "transcript": "Khi nào muốn bán nhà gọi gì nha con? Khi nà muốn bắn nhà gỏi gì nhe con?"
+  },
+  "visec_066_angry_02565": {
+    "wav": "data/raw/ViSEC/wav/visec_066_angry_02565.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      185.22000122070312,
+      100.30999755859375,
+      1.9241000413894653,
+      12.689000129699707,
+      8.239999771118164
+    ],
+    "transcript": "Để chuyện của tôi và cô, tại sao quệ lô sẽ phà?"
+  },
+  "visec_002_angry_02588": {
+    "wav": "data/raw/ViSEC/wav/visec_002_angry_02588.wav",
+    "duration": 2.43,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      249.07000732421875,
+      40.880001068115234,
+      2.1221001148223877,
+      8.494199752807617,
+      14.829999923706055
+    ],
+    "transcript": "Bất cứ giá nào chồng con cũng phải quay về. Bất bất cứ gái nào chồn con cũng quay lại. Bật bất"
+  },
+  "visec_111_neutral_02591": {
+    "wav": "data/raw/ViSEC/wav/visec_111_neutral_02591.wav",
+    "duration": 3.33,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      195.58999633789062,
+      58.290000915527344,
+      3.2725000381469727,
+      14.110799789428711,
+      9.539999961853027
+    ],
+    "transcript": "nên muốn người yêu nặng thêm 2 ngày nữa."
+  },
+  "visec_039_neutral_02615": {
+    "wav": "data/raw/ViSEC/wav/visec_039_neutral_02615.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      236.3699951171875,
+      85.20999908447266,
+      2.8355000019073486,
+      9.878999710083008,
+      11.869999885559082
+    ],
+    "transcript": "Nó bắt lợi mọi thứ."
+  },
+  "visec_003_happy_02651": {
+    "wav": "data/raw/ViSEC/wav/visec_003_happy_02651.wav",
+    "duration": 2.3,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      213.5399932861328,
+      40.18000030517578,
+      2.4672000408172607,
+      13.23639965057373,
+      6.940000057220459
+    ],
+    "transcript": "Có thể là nó sẽ không được như cũ. Có thể nó sẽ khôm được như cụ. Có thật là nó không được cũng như cų. Có"
+  },
+  "visec_016_neutral_02658": {
+    "wav": "data/raw/ViSEC/wav/visec_016_neutral_02658.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      168.99000549316406,
+      37.41999816894531,
+      2.8220999240875244,
+      8.534099578857422,
+      6.710000038146973
+    ],
+    "transcript": "thì anh chốt lượt ra."
+  },
+  "visec_039_angry_02717": {
+    "wav": "data/raw/ViSEC/wav/visec_039_angry_02717.wav",
+    "duration": 2.94,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      215.7899932861328,
+      52.22999954223633,
+      2.5645999908447266,
+      14.522000312805176,
+      10.430000305175781
+    ],
+    "transcript": "và đám đàn ông Biotam không bao giờ biết đến."
+  },
+  "visec_003_neutral_02735": {
+    "wav": "data/raw/ViSEC/wav/visec_003_neutral_02735.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      261.8699951171875,
+      54.41999816894531,
+      1.6187000274658203,
+      8.070899963378906,
+      15.350000381469727
+    ],
+    "transcript": "Thôi nhớ Mẹ mệt lắm rồi đấy"
+  },
+  "visec_003_happy_02759": {
+    "wav": "data/raw/ViSEC/wav/visec_003_happy_02759.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      225.7100067138672,
+      41.540000915527344,
+      1.2436000108718872,
+      6.405300140380859,
+      16.420000076293945
+    ],
+    "transcript": "Ví dụ như"
+  },
+  "visec_120_angry_02793": {
+    "wav": "data/raw/ViSEC/wav/visec_120_angry_02793.wav",
+    "duration": 1.22,
+    "speaker_id": "visec_spk_120",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      130.3800048828125,
+      14.739999771118164,
+      2.138200044631958,
+      6.979599952697754,
+      5.739999771118164
+    ],
+    "transcript": "Cô Hài nè."
+  },
+  "visec_002_sad_02803": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_02803.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      374.0199890136719,
+      139.52999877929688,
+      3.259200096130371,
+      17.313899993896484,
+      6.150000095367432
+    ],
+    "transcript": "Nói chết"
+  },
+  "visec_072_angry_02819": {
+    "wav": "data/raw/ViSEC/wav/visec_072_angry_02819.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      186.6999969482422,
+      41.560001373291016,
+      2.556999921798706,
+      9.417200088500977,
+      12.029999732971191
+    ],
+    "transcript": "Đu đu cầu hôn thở và môn môn."
+  },
+  "visec_014_happy_02861": {
+    "wav": "data/raw/ViSEC/wav/visec_014_happy_02861.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      213.33999633789062,
+      36.45000076293945,
+      3.1117000579833984,
+      11.640299797058105,
+      9.600000381469727
+    ],
+    "transcript": "Tôi có thể mang đồ áo. Tôi có lựa mắn đồ à."
+  },
+  "visec_039_neutral_02865": {
+    "wav": "data/raw/ViSEC/wav/visec_039_neutral_02865.wav",
+    "duration": 2.05,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      163.52999877929688,
+      32.369998931884766,
+      2.4274001121520996,
+      9.787199974060059,
+      13.5
+    ],
+    "transcript": "Nếu có muốn cuộc hôn nhân đi bàn dẫn, nếu có muốn cuộc hôm nhân đi ban dẫn. Nếu con muốn cuộc khôn nhân"
+  },
+  "visec_003_angry_02929": {
+    "wav": "data/raw/ViSEC/wav/visec_003_angry_02929.wav",
+    "duration": 2.43,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      349.8800048828125,
+      55.7400016784668,
+      1.8976999521255493,
+      11.08899974822998,
+      9.710000038146973
+    ],
+    "transcript": "Thế thì anh có tư cách lếp gì mà lên mặt với tôi."
+  },
+  "visec_117_happy_02959": {
+    "wav": "data/raw/ViSEC/wav/visec_117_happy_02959.wav",
+    "duration": 1.79,
+    "speaker_id": "visec_spk_117",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      175.08999633789062,
+      55.189998626708984,
+      2.263700008392334,
+      10.031800270080566,
+      14.140000343322754
+    ],
+    "transcript": "Anh Anh Anh"
+  },
+  "visec_072_angry_02960": {
+    "wav": "data/raw/ViSEC/wav/visec_072_angry_02960.wav",
+    "duration": 2.24,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      225.97999572753906,
+      94.08999633789062,
+      2.415600061416626,
+      14.470499992370605,
+      9.699999809265137
+    ],
+    "transcript": "Sẽ bị dữ vô thời hạn."
+  },
+  "visec_044_happy_02966": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_02966.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      186.05999755859375,
+      33.40999984741211,
+      2.172300100326538,
+      10.796799659729004,
+      11.109999656677246
+    ],
+    "transcript": "Chắc là bây giờ con chưa thích gì lắm đâu."
+  },
+  "visec_062_angry_03048": {
+    "wav": "data/raw/ViSEC/wav/visec_062_angry_03048.wav",
+    "duration": 5.57,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      229.55999755859375,
+      120.2699966430664,
+      2.575500011444092,
+      16.316099166870117,
+      6.329999923706055
+    ],
+    "transcript": "Nó sẽ còn ra ma mở ra liên tục hãy chờ"
+  },
+  "visec_002_sad_03071": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_03071.wav",
+    "duration": 1.02,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      341.69000244140625,
+      33.9900016784668,
+      0.9355999827384949,
+      6.944200038909912,
+      17.1299991607666
+    ],
+    "transcript": "Bên lồn nêm"
+  },
+  "visec_016_sad_03085": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_03085.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      161.47000122070312,
+      76.58999633789062,
+      2.223099946975708,
+      12.633600234985352,
+      11.220000267028809
+    ],
+    "transcript": "Dù em lỳ chí đến đâu, dù em li chí đi đâu,"
+  },
+  "visec_002_happy_03094": {
+    "wav": "data/raw/ViSEC/wav/visec_002_happy_03094.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      260.79998779296875,
+      33.5099983215332,
+      1.5800000429153442,
+      5.536399841308594,
+      18.559999465942383
+    ],
+    "transcript": "Mình không nhìn lại được thấy yêu rời."
+  },
+  "visec_058_sad_03097": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_03097.wav",
+    "duration": 2.11,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      136.52999877929688,
+      43.709999084472656,
+      2.9632999897003174,
+      17.77869987487793,
+      6.590000152587891
+    ],
+    "transcript": "Thì nghe tình mà hài ná."
+  },
+  "visec_003_sad_03150": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_03150.wav",
+    "duration": 1.22,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      178.24000549316406,
+      61.689998626708984,
+      2.5164999961853027,
+      13.964500427246094,
+      8.880000114440918
+    ],
+    "transcript": "Nó dạc lồn ý."
+  },
+  "visec_074_happy_03172": {
+    "wav": "data/raw/ViSEC/wav/visec_074_happy_03172.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_074",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      123.12000274658203,
+      32.61000061035156,
+      4.558199882507324,
+      18.599899291992188,
+      5.099999904632568
+    ],
+    "transcript": "Trúc đó sẽ đông đảo họ hàng rừng."
+  },
+  "visec_044_angry_03203": {
+    "wav": "data/raw/ViSEC/wav/visec_044_angry_03203.wav",
+    "duration": 3.07,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      265.2900085449219,
+      69.7300033569336,
+      1.222499966621399,
+      7.72760009765625,
+      15.9399995803833
+    ],
+    "transcript": "Còn em đã nói đúng mà khói quá trời luôn."
+  },
+  "visec_003_angry_03209": {
+    "wav": "data/raw/ViSEC/wav/visec_003_angry_03209.wav",
+    "duration": 4.42,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      321.9599914550781,
+      63.04999923706055,
+      2.0220999717712402,
+      11.324399948120117,
+      10.350000381469727
+    ],
+    "transcript": "Con ổn anh đi về gái Hôm nay con tô đi tiêm anh cũng đi về Gái"
+  },
+  "visec_098_angry_03222": {
+    "wav": "data/raw/ViSEC/wav/visec_098_angry_03222.wav",
+    "duration": 4.67,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      250.1199951171875,
+      45.88999938964844,
+      2.000999927520752,
+      9.442399978637695,
+      14.59000015258789
+    ],
+    "transcript": "Cô lạy bổ, gắt tông ra cái mồm này ta sống truôi sống nủy đây này."
+  },
+  "visec_066_neutral_03228": {
+    "wav": "data/raw/ViSEC/wav/visec_066_neutral_03228.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      147.5500030517578,
+      56.56999969482422,
+      2.685800075531006,
+      14.657699584960938,
+      9.579999923706055
+    ],
+    "transcript": "Đây là một sự án rất lớn, rất quan trọng."
+  },
+  "visec_003_angry_03233": {
+    "wav": "data/raw/ViSEC/wav/visec_003_angry_03233.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      320.54998779296875,
+      50.22999954223633,
+      1.8808000087738037,
+      10.406800270080566,
+      12.789999961853027
+    ],
+    "transcript": "Mình như người ta đi mua đồ xong để bơ sách đổng đồ"
+  },
+  "visec_062_angry_03236": {
+    "wav": "data/raw/ViSEC/wav/visec_062_angry_03236.wav",
+    "duration": 3.08,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      175.44000244140625,
+      73.55000305175781,
+      3.1916000843048096,
+      15.418399810791016,
+      5.71999979019165
+    ],
+    "transcript": "Đẹp bằng ta, không sang bằng tao Ngày đám thứ người ta"
+  },
+  "visec_044_neutral_03243": {
+    "wav": "data/raw/ViSEC/wav/visec_044_neutral_03243.wav",
+    "duration": 1.6,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      162.52000427246094,
+      44.900001525878906,
+      3.177299976348877,
+      16.562000274658203,
+      5.309999942779541
+    ],
+    "transcript": "Phim cộng dài tập lắm con"
+  },
+  "visec_111_angry_03339": {
+    "wav": "data/raw/ViSEC/wav/visec_111_angry_03339.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      263.2099914550781,
+      61.66999816894531,
+      2.3578999042510986,
+      13.142800331115723,
+      9.010000228881836
+    ],
+    "transcript": "Mà lại dám đi mua thuốc phá thai để uống."
+  },
+  "visec_062_happy_03362": {
+    "wav": "data/raw/ViSEC/wav/visec_062_happy_03362.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_062",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      177.08999633789062,
+      37.18000030517578,
+      2.661900043487549,
+      15.786100387573242,
+      8.09000015258789
+    ],
+    "transcript": "Một cái là mùi dùn em non sợi. Một cái là múi dương em non xói."
+  },
+  "visec_039_happy_03462": {
+    "wav": "data/raw/ViSEC/wav/visec_039_happy_03462.wav",
+    "duration": 1.15,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      155.5500030517578,
+      25.270000457763672,
+      3.436500072479248,
+      14.674500465393066,
+      3.309999942779541
+    ],
+    "transcript": "Em nào?"
+  },
+  "visec_074_angry_03482": {
+    "wav": "data/raw/ViSEC/wav/visec_074_angry_03482.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_074",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      196.47000122070312,
+      86.20999908447266,
+      3.098400115966797,
+      14.512299537658691,
+      8.75
+    ],
+    "transcript": "làm gì thì làm không được ở Mỹ đâu đấy"
+  },
+  "visec_098_sad_03587": {
+    "wav": "data/raw/ViSEC/wav/visec_098_sad_03587.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      130.41000366210938,
+      79.80999755859375,
+      4.269700050354004,
+      17.805999755859375,
+      5.619999885559082
+    ],
+    "transcript": "Một ngày nhắm mắt bỏ qua, một ngày nhanh mắt mắt vỏ qua."
+  },
+  "visec_044_happy_03598": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_03598.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      186.05999755859375,
+      33.40999984741211,
+      2.172300100326538,
+      10.796799659729004,
+      11.109999656677246
+    ],
+    "transcript": "Chắc là bây giờ con chưa thích gì lắm đâu."
+  },
+  "visec_014_angry_03602": {
+    "wav": "data/raw/ViSEC/wav/visec_014_angry_03602.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      263.3599853515625,
+      96.4800033569336,
+      1.5734000205993652,
+      13.04259967803955,
+      5.349999904632568
+    ],
+    "transcript": "Đi lạng lạc, đoàn đoạn, đuàn đuạn, lạy đoán, đen đen, đ"
+  },
+  "visec_003_sad_03608": {
+    "wav": "data/raw/ViSEC/wav/visec_003_sad_03608.wav",
+    "duration": 2.18,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      146.75,
+      66.97000122070312,
+      4.763199806213379,
+      14.48960018157959,
+      10.039999961853027
+    ],
+    "transcript": "Nhưng cố gặng sống tốt cuộc đời của mình. Nhưng cô gặn sống tuốt cuộc sống của mình, nhưng cô g"
+  },
+  "visec_006_happy_03626": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_03626.wav",
+    "duration": 3.27,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      304.32000732421875,
+      43.779998779296875,
+      1.8759000301361084,
+      10.812899589538574,
+      11.90999984741211
+    ],
+    "transcript": "Lúc nào đỏ rảnh mà cả cô súng lại đó mọi người Lúc nâng đỏ dành mà cả cố súng lai đó"
+  },
+  "visec_117_happy_03630": {
+    "wav": "data/raw/ViSEC/wav/visec_117_happy_03630.wav",
+    "duration": 1.79,
+    "speaker_id": "visec_spk_117",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      175.08999633789062,
+      55.189998626708984,
+      2.263700008392334,
+      10.031800270080566,
+      14.140000343322754
+    ],
+    "transcript": "Anh Anh Anh"
+  },
+  "visec_096_neutral_03639": {
+    "wav": "data/raw/ViSEC/wav/visec_096_neutral_03639.wav",
+    "duration": 1.02,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      202.3800048828125,
+      49.41999816894531,
+      2.9254000186920166,
+      9.455499649047852,
+      10.579999923706055
+    ],
+    "transcript": "Còn phải là một người đó, con phải là người đồng hôn."
+  },
+  "visec_074_neutral_03647": {
+    "wav": "data/raw/ViSEC/wav/visec_074_neutral_03647.wav",
+    "duration": 1.09,
+    "speaker_id": "visec_spk_074",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      148.69000244140625,
+      38.02000045776367,
+      3.7708001136779785,
+      15.32699966430664,
+      4.739999771118164
+    ],
+    "transcript": "Cả thống sáng"
+  },
+  "visec_096_sad_03669": {
+    "wav": "data/raw/ViSEC/wav/visec_096_sad_03669.wav",
+    "duration": 1.02,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      252.50999450683594,
+      36.279998779296875,
+      2.1231000423431396,
+      9.915499687194824,
+      10.829999923706055
+    ],
+    "transcript": "Lúc đó là côi."
+  },
+  "visec_039_sad_03681": {
+    "wav": "data/raw/ViSEC/wav/visec_039_sad_03681.wav",
+    "duration": 3.58,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      227.42999267578125,
+      111.47000122070312,
+      3.86080002784729,
+      14.797499656677246,
+      4.639999866485596
+    ],
+    "transcript": "Chỉ cần có cháu nổi bên mình chơi cản hài cũng vui rồi."
+  },
+  "visec_066_neutral_03775": {
+    "wav": "data/raw/ViSEC/wav/visec_066_neutral_03775.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      125.68000030517578,
+      20.729999542236328,
+      2.3835999965667725,
+      17.285999298095703,
+      8.359999656677246
+    ],
+    "transcript": "Em đi làm một mình thôi Đừng để đứa nào trong công ty biết"
+  },
+  "visec_006_happy_03834": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_03834.wav",
+    "duration": 3.8,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      361.3399963378906,
+      81.9800033569336,
+      2.2428998947143555,
+      11.75059986114502,
+      11.420000076293945
+    ],
+    "transcript": "Bên sẽ ăn quà súng nhá! Hôm nay bên sẽ an quà xung"
+  },
+  "visec_058_sad_03863": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_03863.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      137.41000366210938,
+      48.900001525878906,
+      3.2370998859405518,
+      18.92930030822754,
+      7.099999904632568
+    ],
+    "transcript": "Mình nó lo cho nó ăn học."
+  },
+  "visec_003_neutral_03888": {
+    "wav": "data/raw/ViSEC/wav/visec_003_neutral_03888.wav",
+    "duration": 3.58,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      203.50999450683594,
+      54.869998931884766,
+      1.8207000494003296,
+      10.41670036315918,
+      12.15999984741211
+    ],
+    "transcript": "Khách quan mà nói nhìn vào mùi quan hệ giữ Anh và bố luật."
+  },
+  "visec_120_happy_03908": {
+    "wav": "data/raw/ViSEC/wav/visec_120_happy_03908.wav",
+    "duration": 1.02,
+    "speaker_id": "visec_spk_120",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      96.62000274658203,
+      21.030000686645508,
+      6.255099773406982,
+      19.773500442504883,
+      1.2699999809265137
+    ],
+    "transcript": "Vậy nhớ cậu."
+  },
+  "visec_003_angry_03915": {
+    "wav": "data/raw/ViSEC/wav/visec_003_angry_03915.wav",
+    "duration": 6.78,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      278.3299865722656,
+      75.2699966430664,
+      2.5899999141693115,
+      12.165300369262695,
+      9.3100004196167
+    ],
+    "transcript": "Tôi đang thắc mắc không hiểu, việc tôi đi với anh Dũng và việc anh đi với bảo cố ký chất của anh, nó có"
+  },
+  "visec_006_neutral_03928": {
+    "wav": "data/raw/ViSEC/wav/visec_006_neutral_03928.wav",
+    "duration": 4.03,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      312.79998779296875,
+      57.06999969482422,
+      1.4610999822616577,
+      15.186699867248535,
+      9.770000457763672
+    ],
+    "transcript": "Con nhận người bị khách lý để điều trị bản Covid-19."
+  },
+  "visec_016_sad_03941": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_03941.wav",
+    "duration": 1.73,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      203.30999755859375,
+      34.220001220703125,
+      2.092099905014038,
+      6.605400085449219,
+      11.210000038146973
+    ],
+    "transcript": "chỉ toàn là giả dối."
+  },
+  "visec_120_angry_03943": {
+    "wav": "data/raw/ViSEC/wav/visec_120_angry_03943.wav",
+    "duration": 1.22,
+    "speaker_id": "visec_spk_120",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      146.24000549316406,
+      19.829999923706055,
+      2.9965999126434326,
+      8.623299598693848,
+      10.5
+    ],
+    "transcript": "Hả mận chí bảm lượt tốt dậy."
+  },
+  "visec_081_neutral_03946": {
+    "wav": "data/raw/ViSEC/wav/visec_081_neutral_03946.wav",
+    "duration": 2.18,
+    "speaker_id": "visec_spk_081",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      135.36000061035156,
+      23.270000457763672,
+      2.731800079345703,
+      10.588299751281738,
+      11.010000228881836
+    ],
+    "transcript": "Rùi có người đỡ bộng thiên xác."
+  },
+  "visec_003_neutral_03967": {
+    "wav": "data/raw/ViSEC/wav/visec_003_neutral_03967.wav",
+    "duration": 3.39,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      190.25999450683594,
+      52.22999954223633,
+      2.7021000385284424,
+      10.212300300598145,
+      8.880000114440918
+    ],
+    "transcript": "Thì anh cũng biết là cái hợp đồng của em với anh Vũ chị giá 3 tỷ đúng không?"
+  },
+  "visec_044_happy_03973": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_03973.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      246.5500030517578,
+      43.279998779296875,
+      1.565600037574768,
+      7.856299877166748,
+      14.649999618530273
+    ],
+    "transcript": "Chẳng lẽ mẹ con mà nó không nói chuyện được sao?"
+  },
+  "visec_074_angry_04005": {
+    "wav": "data/raw/ViSEC/wav/visec_074_angry_04005.wav",
+    "duration": 1.15,
+    "speaker_id": "visec_spk_074",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      285.9700012207031,
+      39.560001373291016,
+      2.1898000240325928,
+      8.320500373840332,
+      13.720000267028809
+    ],
+    "transcript": "Mẹ pháp điên lên mà. Mẹ Pháp điền lên mà Mẹ Fafnian lên mà"
+  },
+  "visec_002_neutral_04047": {
+    "wav": "data/raw/ViSEC/wav/visec_002_neutral_04047.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      216.58999633789062,
+      64.66999816894531,
+      2.977099895477295,
+      14.140800476074219,
+      10.3100004196167
+    ],
+    "transcript": "Mình đã trú kiểu hơn chị. Mình lạ chúa giận hơn chị... Mình mạnh đã trút giận hôn chị."
+  },
+  "visec_096_angry_04054": {
+    "wav": "data/raw/ViSEC/wav/visec_096_angry_04054.wav",
+    "duration": 2.69,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      323.95001220703125,
+      83.16999816894531,
+      2.341599941253662,
+      12.844200134277344,
+      9.989999771118164
+    ],
+    "transcript": "Mà đã nghe thằng Tu Trọng nó nói rõ ràng rồi."
+  },
+  "visec_072_happy_04078": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_04078.wav",
+    "duration": 2.37,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      271.67999267578125,
+      149.2100067138672,
+      2.0225000381469727,
+      12.267600059509277,
+      8.010000228881836
+    ],
+    "transcript": "Em xin à?"
+  },
+  "visec_096_neutral_04106": {
+    "wav": "data/raw/ViSEC/wav/visec_096_neutral_04106.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      182.0399932861328,
+      31.780000686645508,
+      1.8042000532150269,
+      8.398200035095215,
+      14.260000228881836
+    ],
+    "transcript": "Thu yạ, giích này có thú yạ. Giích này cũng thúy."
+  },
+  "visec_070_sad_04125": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_04125.wav",
+    "duration": 2.69,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      273.4200134277344,
+      134.85000610351562,
+      4.605599880218506,
+      17.42329978942871,
+      6.659999847412109
+    ],
+    "transcript": "Vì rồi, các lứt như tự khúc"
+  },
+  "visec_058_angry_04142": {
+    "wav": "data/raw/ViSEC/wav/visec_058_angry_04142.wav",
+    "duration": 3.01,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      250.32000732421875,
+      115.9000015258789,
+      2.83489990234375,
+      11.174599647521973,
+      9.0600004196167
+    ],
+    "transcript": "Thì ra lâu nay ông vẫn lấy lúc làm chuyện này phải không?"
+  },
+  "visec_044_angry_04172": {
+    "wav": "data/raw/ViSEC/wav/visec_044_angry_04172.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      314.9800109863281,
+      57.619998931884766,
+      1.682800054550171,
+      11.329899787902832,
+      11.479999542236328
+    ],
+    "transcript": "Bảo ở đây nè, mà bày la nó như vậy hả?"
+  },
+  "visec_014_angry_04324": {
+    "wav": "data/raw/ViSEC/wav/visec_014_angry_04324.wav",
+    "duration": 2.62,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      357.67999267578125,
+      106.55000305175781,
+      3.0223000049591064,
+      14.723199844360352,
+      5.070000171661377
+    ],
+    "transcript": "Tổ này phải chán chụp thang rồi đấy. Tổ đấy phải chánh chụt thang ra đấy."
+  },
+  "visec_044_neutral_04334": {
+    "wav": "data/raw/ViSEC/wav/visec_044_neutral_04334.wav",
+    "duration": 1.22,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      180.72000122070312,
+      17.760000228881836,
+      1.6382999420166016,
+      7.846700191497803,
+      15.619999885559082
+    ],
+    "transcript": "Hôm nay làm đêm, hôm nay là làm đềm. Hôm ngày làm đồn. Hồi ngay làm đẹp. Hông ng"
+  },
+  "visec_014_neutral_04434": {
+    "wav": "data/raw/ViSEC/wav/visec_014_neutral_04434.wav",
+    "duration": 3.58,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      185.7899932861328,
+      61.599998474121094,
+      3.016200065612793,
+      16.414600372314453,
+      5.28000020980835
+    ],
+    "transcript": "là chú lễ mỏ. Gọi là lòng thành của Trung Quốc."
+  },
+  "visec_006_neutral_04494": {
+    "wav": "data/raw/ViSEC/wav/visec_006_neutral_04494.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      319.1700134277344,
+      51.349998474121094,
+      1.4178999662399292,
+      11.336299896240234,
+      9.380000114440918
+    ],
+    "transcript": "Mình nhận tình trí."
+  },
+  "visec_066_angry_04543": {
+    "wav": "data/raw/ViSEC/wav/visec_066_angry_04543.wav",
+    "duration": 2.11,
+    "speaker_id": "visec_spk_066",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      170.4600067138672,
+      110.93000030517578,
+      1.9771000146865845,
+      13.85159969329834,
+      4.460000038146973
+    ],
+    "transcript": "Cô tưởng là cô đi thẳng vào phòng xếp."
+  },
+  "visec_016_sad_04607": {
+    "wav": "data/raw/ViSEC/wav/visec_016_sad_04607.wav",
+    "duration": 1.22,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      262.0799865722656,
+      46.83000183105469,
+      3.498800039291382,
+      10.514900207519531,
+      9.09000015258789
+    ],
+    "transcript": "Tính hồng miết. Tính không biết."
+  },
+  "visec_072_happy_04629": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_04629.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      170.4199981689453,
+      27.68000030517578,
+      1.511299967765808,
+      6.634699821472168,
+      18.25
+    ],
+    "transcript": "I knew I'm the one who's the one I'm in love with. I knew you were the one. I know you're the one that I'm not. I thought"
+  },
+  "visec_058_sad_04648": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_04648.wav",
+    "duration": 3.07,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      325.55999755859375,
+      133.77000427246094,
+      2.1638998985290527,
+      18.385900497436523,
+      6.210000038146973
+    ],
+    "transcript": "Mà bị yếu rồi, cho nên mà nghĩ là con Bao"
+  },
+  "visec_070_sad_04649": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_04649.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      82.3499984741211,
+      5.239999771118164,
+      2.4902000427246094,
+      14.901800155639648,
+      3.0299999713897705
+    ],
+    "transcript": "Sao con lại chơi bá tròn này? Sao không lại chay bá to này?"
+  },
+  "visec_006_happy_04656": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_04656.wav",
+    "duration": 1.17,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      325.45001220703125,
+      57.0099983215332,
+      0.9463000297546387,
+      9.981599807739258,
+      14.710000038146973
+    ],
+    "transcript": "Mày dành nhau luôn nè."
+  },
+  "visec_096_angry_04659": {
+    "wav": "data/raw/ViSEC/wav/visec_096_angry_04659.wav",
+    "duration": 4.35,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      226.72999572753906,
+      59.58000183105469,
+      2.4814000129699707,
+      8.99489974975586,
+      13.710000038146973
+    ],
+    "transcript": "Vậy thì mình cứ cho tiến hành đám cứ theo đúng y lễ đi. Tôi đã tìm được người nụ."
+  },
+  "visec_096_neutral_04666": {
+    "wav": "data/raw/ViSEC/wav/visec_096_neutral_04666.wav",
+    "duration": 2.88,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      187.91000366210938,
+      42.630001068115234,
+      1.8327000141143799,
+      7.804599761962891,
+      15.109999656677246
+    ],
+    "transcript": "Thật ra, chuyện này chỉ bốc mình ông Anh biết."
+  },
+  "visec_081_neutral_04702": {
+    "wav": "data/raw/ViSEC/wav/visec_081_neutral_04702.wav",
+    "duration": 2.75,
+    "speaker_id": "visec_spk_081",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      109.20999908447266,
+      44.65999984741211,
+      2.851300001144409,
+      13.3302001953125,
+      9.520000457763672
+    ],
+    "transcript": "Bạ phương có can dự tới cái chuyện mà mở hai bị bắt góp không?"
+  },
+  "visec_114_angry_04748": {
+    "wav": "data/raw/ViSEC/wav/visec_114_angry_04748.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_114",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      366.67999267578125,
+      116.26000213623047,
+      3.1226999759674072,
+      14.696399688720703,
+      5.050000190734863
+    ],
+    "transcript": "Nói nãy nào đào tạo những son ngùi, nghe mùi khải khó như vậy."
+  },
+  "visec_002_happy_04761": {
+    "wav": "data/raw/ViSEC/wav/visec_002_happy_04761.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      260.79998779296875,
+      33.5099983215332,
+      1.5800000429153442,
+      5.536399841308594,
+      18.559999465942383
+    ],
+    "transcript": "Mình không nhìn lại được thấy yêu rời."
+  },
+  "visec_117_happy_04774": {
+    "wav": "data/raw/ViSEC/wav/visec_117_happy_04774.wav",
+    "duration": 3.58,
+    "speaker_id": "visec_spk_117",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      244.5500030517578,
+      61.81999969482422,
+      2.1705000400543213,
+      12.307100296020508,
+      10.199999809265137
+    ],
+    "transcript": "Nếu như mình chăm chỉ, mình lập kế hoạch chính xác để chất chẳng sẽ thành công."
+  },
+  "visec_044_sad_04792": {
+    "wav": "data/raw/ViSEC/wav/visec_044_sad_04792.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      185.86000061035156,
+      73.94000244140625,
+      2.3615000247955322,
+      17.699499130249023,
+      8.970000267028809
+    ],
+    "transcript": "bây giờ dự ghé mà thương con chồng nhưng ngay đoàn này em thương"
+  },
+  "visec_039_happy_04798": {
+    "wav": "data/raw/ViSEC/wav/visec_039_happy_04798.wav",
+    "duration": 3.01,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      168.72999572753906,
+      61.720001220703125,
+      3.515899896621704,
+      14.646599769592285,
+      7.909999847412109
+    ],
+    "transcript": "Cái nó tăng hồ em bé mà không có bị sớt."
+  },
+  "visec_002_sad_04803": {
+    "wav": "data/raw/ViSEC/wav/visec_002_sad_04803.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      292.6600036621094,
+      55.2400016784668,
+      2.6988000869750977,
+      9.161800384521484,
+      13.90999984741211
+    ],
+    "transcript": "Chứ không thể nào giả được"
+  },
+  "visec_072_happy_04815": {
+    "wav": "data/raw/ViSEC/wav/visec_072_happy_04815.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_072",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      145.1699981689453,
+      54.5099983215332,
+      2.4939000606536865,
+      17.929100036621094,
+      3.75
+    ],
+    "transcript": "Ai là buồn ngắm?"
+  },
+  "visec_039_angry_04867": {
+    "wav": "data/raw/ViSEC/wav/visec_039_angry_04867.wav",
+    "duration": 1.54,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      242.4199981689453,
+      47.09000015258789,
+      1.6066999435424805,
+      10.901900291442871,
+      13.390000343322754
+    ],
+    "transcript": "nếu như nó không hoang tâm nếu nó không quan tâm"
+  },
+  "visec_002_happy_04896": {
+    "wav": "data/raw/ViSEC/wav/visec_002_happy_04896.wav",
+    "duration": 1.41,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      130.74000549316406,
+      48.15999984741211,
+      2.019200086593628,
+      16.955900192260742,
+      10.0600004196167
+    ],
+    "transcript": "ĐẳNG"
+  },
+  "visec_044_sad_04908": {
+    "wav": "data/raw/ViSEC/wav/visec_044_sad_04908.wav",
+    "duration": 4.8,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      215.16000366210938,
+      73.08999633789062,
+      3.4790000915527344,
+      17.26289939880371,
+      5.949999809265137
+    ],
+    "transcript": "Nó điên mươi mục để em mà nó không về Em lo cho nó, đó anh thấy không?"
+  },
+  "visec_111_neutral_04911": {
+    "wav": "data/raw/ViSEC/wav/visec_111_neutral_04911.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_111",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      220.1199951171875,
+      70.72000122070312,
+      2.4114999771118164,
+      15.332500457763672,
+      8.819999694824219
+    ],
+    "transcript": "Hãy chán từ mùa thuốc ống."
+  },
+  "visec_058_angry_04912": {
+    "wav": "data/raw/ViSEC/wav/visec_058_angry_04912.wav",
+    "duration": 1.66,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      280.1300048828125,
+      152.2100067138672,
+      4.087399959564209,
+      17.207700729370117,
+      4.920000076293945
+    ],
+    "transcript": "Mà sẽ cho lĩnh cộng rau vậy đó."
+  },
+  "visec_039_angry_04927": {
+    "wav": "data/raw/ViSEC/wav/visec_039_angry_04927.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      233.69000244140625,
+      61.779998779296875,
+      2.6184000968933105,
+      11.91569995880127,
+      13.6899995803833
+    ],
+    "transcript": "Vì bấn đề là thằng Vũ đang để ý cơ cô"
+  },
+  "visec_044_neutral_04929": {
+    "wav": "data/raw/ViSEC/wav/visec_044_neutral_04929.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      150.82000732421875,
+      49.459999084472656,
+      2.1898999214172363,
+      17.116100311279297,
+      5.369999885559082
+    ],
+    "transcript": "Ok, người ta nổi cách cư xử với con"
+  },
+  "visec_006_happy_04945": {
+    "wav": "data/raw/ViSEC/wav/visec_006_happy_04945.wav",
+    "duration": 2.5,
+    "speaker_id": "visec_spk_006",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      329.9100036621094,
+      69.98999786376953,
+      1.7963999509811401,
+      12.317700386047363,
+      11.520000457763672
+    ],
+    "transcript": "Nếu khi mon nhanh về thì nhớ rửa sạch nhá."
+  },
+  "visec_044_sad_04954": {
+    "wav": "data/raw/ViSEC/wav/visec_044_sad_04954.wav",
+    "duration": 1.73,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      205.85000610351562,
+      57.959999084472656,
+      2.497499942779541,
+      15.2052001953125,
+      12.789999961853027
+    ],
+    "transcript": "Để gì đọc con nha. Để vì đọt con nè. Đấy gì đập con nhe. Đ给 gì đụt"
+  },
+  "visec_016_happy_04960": {
+    "wav": "data/raw/ViSEC/wav/visec_016_happy_04960.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      228.11000061035156,
+      60.040000915527344,
+      2.0320000648498535,
+      10.778300285339355,
+      3.559999942779541
+    ],
+    "transcript": "nó để xếp nó."
+  },
+  "visec_039_happy_04996": {
+    "wav": "data/raw/ViSEC/wav/visec_039_happy_04996.wav",
+    "duration": 3.2,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      227.52999877929688,
+      108.3499984741211,
+      3.0030999183654785,
+      14.074999809265137,
+      9.59000015258789
+    ],
+    "transcript": "Vậy cưng quá con ha Còn..."
+  },
+  "visec_096_sad_05021": {
+    "wav": "data/raw/ViSEC/wav/visec_096_sad_05021.wav",
+    "duration": 1.28,
+    "speaker_id": "visec_spk_096",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      269.92999267578125,
+      55.11000061035156,
+      2.906899929046631,
+      11.998200416564941,
+      13.25
+    ],
+    "transcript": "Đúng là nếch chữ của ba lạng."
+  },
+  "visec_039_happy_05027": {
+    "wav": "data/raw/ViSEC/wav/visec_039_happy_05027.wav",
+    "duration": 1.98,
+    "speaker_id": "visec_spk_039",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      163.9199981689453,
+      21.979999542236328,
+      1.8381999731063843,
+      10.242199897766113,
+      11.420000076293945
+    ],
+    "transcript": "Hồng hồng tặng dở với tặn mẹ cái gì?"
+  },
+  "visec_058_sad_05033": {
+    "wav": "data/raw/ViSEC/wav/visec_058_sad_05033.wav",
+    "duration": 2.11,
+    "speaker_id": "visec_spk_058",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      286.69000244140625,
+      209.91000366210938,
+      4.196499824523926,
+      19.015600204467773,
+      8.609999656677246
+    ],
+    "transcript": "Chịu cầu thật kênh nhé, đời ơi."
+  },
+  "visec_098_sad_05052": {
+    "wav": "data/raw/ViSEC/wav/visec_098_sad_05052.wav",
+    "duration": 1.02,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      134.4499969482422,
+      41.11000061035156,
+      2.599900007247925,
+      9.58810043334961,
+      11.270000457763672
+    ],
+    "transcript": "Vì..."
+  },
+  "visec_016_happy_05089": {
+    "wav": "data/raw/ViSEC/wav/visec_016_happy_05089.wav",
+    "duration": 1.15,
+    "speaker_id": "visec_spk_016",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      197.4199981689453,
+      30.829999923706055,
+      1.8220000267028809,
+      11.437199592590332,
+      13.869999885559082
+    ],
+    "transcript": "là lòng hương à?"
+  },
+  "visec_070_sad_05093": {
+    "wav": "data/raw/ViSEC/wav/visec_070_sad_05093.wav",
+    "duration": 2.56,
+    "speaker_id": "visec_spk_070",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      130.64999389648438,
+      62.189998626708984,
+      4.366399765014648,
+      16.39579963684082,
+      4.639999866485596
+    ],
+    "transcript": "Lại em mà không giúp gì được em mà cần Lại mà không gấp gì được tìm em mà cơn Lại im à không giữ gì được"
+  },
+  "visec_003_neutral_05103": {
+    "wav": "data/raw/ViSEC/wav/visec_003_neutral_05103.wav",
+    "duration": 1.47,
+    "speaker_id": "visec_spk_003",
+    "emotion_label": "neu",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      218.63999938964844,
+      65.22000122070312,
+      2.178299903869629,
+      8.021200180053711,
+      13.149999618530273
+    ],
+    "transcript": "Rồi nãy ở bên nhà tôi"
+  },
+  "visec_002_angry_05159": {
+    "wav": "data/raw/ViSEC/wav/visec_002_angry_05159.wav",
+    "duration": 2.88,
+    "speaker_id": "visec_spk_002",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      342.6499938964844,
+      65.38999938964844,
+      2.081199884414673,
+      7.990499973297119,
+      13.539999961853027
+    ],
+    "transcript": "Nếu có Gang thì mình tìm ra kẻ ghê ra chuyện này mà trả sầu đi!"
+  },
+  "visec_014_sad_05218": {
+    "wav": "data/raw/ViSEC/wav/visec_014_sad_05218.wav",
+    "duration": 1.86,
+    "speaker_id": "visec_spk_014",
+    "emotion_label": "sad",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      290.510009765625,
+      86.20999908447266,
+      2.257200002670288,
+      8.749899864196777,
+      10.869999885559082
+    ],
+    "transcript": "Võng dì là nhanh khả trợ."
+  },
+  "visec_098_angry_05227": {
+    "wav": "data/raw/ViSEC/wav/visec_098_angry_05227.wav",
+    "duration": 2.82,
+    "speaker_id": "visec_spk_098",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      236.82000732421875,
+      36.70000076293945,
+      2.316499948501587,
+      11.68649959564209,
+      13.289999961853027
+    ],
+    "transcript": "Mày có biết là lâu lắm rồi tao không nhìn thấy mặt trời không?"
+  },
+  "visec_044_happy_05242": {
+    "wav": "data/raw/ViSEC/wav/visec_044_happy_05242.wav",
+    "duration": 1.92,
+    "speaker_id": "visec_spk_044",
+    "emotion_label": "hap",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      212.50999450683594,
+      37.5,
+      1.6342999935150146,
+      10.213500022888184,
+      14.949999809265137
+    ],
+    "transcript": "Vì nói chuyện với con cháu xíu nha."
+  },
+  "visec_017_angry_05272": {
+    "wav": "data/raw/ViSEC/wav/visec_017_angry_05272.wav",
+    "duration": 1.34,
+    "speaker_id": "visec_spk_017",
+    "emotion_label": "ang",
+    "language": "vi",
+    "dataset": "visec",
+    "acoustic_phys": [
+      277.9800109863281,
+      43.34000015258789,
+      2.896699905395508,
+      16.628400802612305,
+      8.380000114440918
+    ],
+    "transcript": "Mình có giám bật nếu. Mình không giám tập nếu, không giảm bật, không có giản bật. M"
+  },
+  "ravdess_03-01-01-01-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-01-01-01-01-21.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      100.12999725341797,
+      12.420000076293945,
+      2.307300090789795,
+      15.663299560546875,
+      9.760000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-01-01-01-02-21.wav",
+    "duration": 3.97,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      97.70999908447266,
+      11.460000038146973,
+      2.250699996948242,
+      15.034700393676758,
+      10.260000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-01-01-02-01-21.wav",
+    "duration": 3.6,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      103.11000061035156,
+      56.09000015258789,
+      2.700000047683716,
+      15.263500213623047,
+      7.900000095367432
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-01-01-02-02-21.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      95.1500015258789,
+      10.5,
+      2.15939998626709,
+      14.381099700927734,
+      8.420000076293945
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-01-01-01-21.wav",
+    "duration": 4.04,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      94.37000274658203,
+      12.359999656677246,
+      1.7308000326156616,
+      10.666899681091309,
+      11.729999542236328
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-01-01-02-21.wav",
+    "duration": 4.0,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      93.30000305175781,
+      9.449999809265137,
+      2.239500045776367,
+      12.596799850463867,
+      11.140000343322754
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-01-02-01-21.wav",
+    "duration": 3.8,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      93.11000061035156,
+      11.619999885559082,
+      2.1113998889923096,
+      12.401599884033203,
+      9.979999542236328
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-01-02-02-21.wav",
+    "duration": 4.07,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      93.93000030517578,
+      9.4399995803833,
+      1.562399983406067,
+      10.864999771118164,
+      10.84000015258789
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-02-01-01-21.wav",
+    "duration": 4.0,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      96.08000183105469,
+      12.65999984741211,
+      1.6205999851226807,
+      10.324799537658691,
+      11.1899995803833
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-02-01-02-21.wav",
+    "duration": 4.17,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      94.1500015258789,
+      9.390000343322754,
+      1.6217000484466553,
+      10.714099884033203,
+      11.619999885559082
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-02-02-01-21.wav",
+    "duration": 4.14,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      96.1500015258789,
+      11.680000305175781,
+      1.396399974822998,
+      11.467900276184082,
+      10.890000343322754
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-02-02-02-02-21.wav",
+    "duration": 3.97,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      99.13999938964844,
+      49.81999969482422,
+      1.6797000169754028,
+      10.85099983215332,
+      10.220000267028809
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-01-01-01-21.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      139.72999572753906,
+      102.0199966430664,
+      3.1705000400543213,
+      13.780900001525879,
+      10.140000343322754
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-01-01-02-21.wav",
+    "duration": 3.8,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      123.87000274658203,
+      61.189998626708984,
+      2.579400062561035,
+      12.821999549865723,
+      11.199999809265137
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-01-02-01-21.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      130.7899932861328,
+      81.51000213623047,
+      2.6754000186920166,
+      13.86620044708252,
+      9.0
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-01-02-02-21.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      115.98999786376953,
+      20.799999237060547,
+      2.9667999744415283,
+      15.796299934387207,
+      9.34000015258789
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-02-01-01-21.wav",
+    "duration": 3.8,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      174.1300048828125,
+      80.13999938964844,
+      2.289599895477295,
+      13.254599571228027,
+      8.260000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-02-01-02-21.wav",
+    "duration": 3.94,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      187.1300048828125,
+      87.44999694824219,
+      3.111999988555908,
+      14.607600212097168,
+      7.260000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-02-02-01-21.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      139.74000549316406,
+      23.40999984741211,
+      2.5074000358581543,
+      14.656800270080566,
+      7.679999828338623
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-03-02-02-02-21.wav",
+    "duration": 3.8,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      185.8300018310547,
+      89.47000122070312,
+      3.628499984741211,
+      12.772299766540527,
+      8.390000343322754
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-01-01-01-21.wav",
+    "duration": 4.3,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      163.08999633789062,
+      121.08000183105469,
+      3.0353000164031982,
+      19.078899383544922,
+      7.269999980926514
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-01-01-02-21.wav",
+    "duration": 4.6,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      133.63999938964844,
+      118.5199966430664,
+      2.6284000873565674,
+      12.916399955749512,
+      7.820000171661377
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-01-02-01-21.wav",
+    "duration": 4.07,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      101.75,
+      50.36000061035156,
+      2.0137999057769775,
+      12.033499717712402,
+      7.989999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-01-02-02-21.wav",
+    "duration": 4.2,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      140.8800048828125,
+      114.04000091552734,
+      3.36080002784729,
+      14.563300132751465,
+      7.369999885559082
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-02-01-01-21.wav",
+    "duration": 4.17,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      188.25999450683594,
+      125.81999969482422,
+      2.5160999298095703,
+      14.702899932861328,
+      7.070000171661377
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-02-01-02-21.wav",
+    "duration": 4.27,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      215.97999572753906,
+      109.91000366210938,
+      3.658900022506714,
+      16.783700942993164,
+      7.360000133514404
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-02-02-01-21.wav",
+    "duration": 4.27,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      196.9199981689453,
+      145.44000244140625,
+      3.6558001041412354,
+      17.038700103759766,
+      7.489999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-04-02-02-02-21.wav",
+    "duration": 4.14,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      258.239990234375,
+      167.75,
+      4.3130998611450195,
+      16.588699340820312,
+      6.860000133514404
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-01-01-01-21.wav",
+    "duration": 4.14,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      170.89999389648438,
+      83.19999694824219,
+      2.458699941635132,
+      12.136099815368652,
+      8.0
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-01-01-02-21.wav",
+    "duration": 4.0,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      174.52000427246094,
+      99.9000015258789,
+      1.9463000297546387,
+      10.710100173950195,
+      8.640000343322754
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-01-02-01-21.wav",
+    "duration": 4.07,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      175.39999389648438,
+      79.58999633789062,
+      2.848299980163574,
+      13.420599937438965,
+      6.980000019073486
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-01-02-02-21.wav",
+    "duration": 3.94,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      168.64999389648438,
+      82.30999755859375,
+      2.7500998973846436,
+      12.19320011138916,
+      6.199999809265137
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-01-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-02-01-01-21.wav",
+    "duration": 4.37,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      201.33999633789062,
+      34.97999954223633,
+      1.5247999429702759,
+      11.0516996383667,
+      8.3100004196167
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-01-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-02-01-02-21.wav",
+    "duration": 4.47,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      242.6699981689453,
+      60.5,
+      2.4472999572753906,
+      11.793999671936035,
+      8.770000457763672
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-02-01-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-02-02-01-21.wav",
+    "duration": 4.1,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      203.16000366210938,
+      82.25,
+      2.0776000022888184,
+      11.622699737548828,
+      7.0
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-02-02-21": {
+    "wav": "data/raw/RAVDESS/Actor_21/03-01-05-02-02-02-21.wav",
+    "duration": 4.24,
+    "speaker_id": "ravdess_Actor_21",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      227.94000244140625,
+      92.36000061035156,
+      2.3566999435424805,
+      12.357600212097168,
+      6.949999809265137
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-01-01-01-01-22.wav",
+    "duration": 3.64,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      186.66000366210938,
+      20.84000015258789,
+      2.0989999771118164,
+      7.770699977874756,
+      13.449999809265137
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-01-01-01-02-22.wav",
+    "duration": 3.44,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      195.02999877929688,
+      27.1200008392334,
+      1.6792000532150269,
+      11.386899948120117,
+      12.470000267028809
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-01-01-02-01-22.wav",
+    "duration": 3.6,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      193.77999877929688,
+      28.420000076293945,
+      2.0151000022888184,
+      10.021400451660156,
+      12.859999656677246
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-01-01-02-02-22.wav",
+    "duration": 3.54,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      192.83999633789062,
+      24.0,
+      1.81659996509552,
+      8.085200309753418,
+      12.600000381469727
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-01-01-01-22.wav",
+    "duration": 3.54,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      187.11000061035156,
+      31.209999084472656,
+      2.3120999336242676,
+      10.262999534606934,
+      11.720000267028809
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-01-01-02-22.wav",
+    "duration": 3.57,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      196.14999389648438,
+      45.18000030517578,
+      2.06469988822937,
+      10.03499984741211,
+      13.010000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-01-02-01-22.wav",
+    "duration": 3.57,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      190.77000427246094,
+      31.600000381469727,
+      1.8701000213623047,
+      9.730999946594238,
+      11.539999961853027
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-01-02-02-22.wav",
+    "duration": 3.54,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      180.85000610351562,
+      29.3700008392334,
+      1.943600058555603,
+      9.230400085449219,
+      10.65999984741211
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-02-01-01-22.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      179.4499969482422,
+      28.799999237060547,
+      1.7302000522613525,
+      8.643400192260742,
+      11.119999885559082
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-02-01-02-22.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      182.02999877929688,
+      29.059999465942383,
+      1.5607999563217163,
+      8.468199729919434,
+      12.329999923706055
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-02-02-01-22.wav",
+    "duration": 3.64,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      186.8800048828125,
+      27.809999465942383,
+      2.222399950027466,
+      9.332900047302246,
+      11.239999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-02-02-02-02-22.wav",
+    "duration": 3.77,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      177.1199951171875,
+      25.5,
+      1.80239999294281,
+      7.7657999992370605,
+      9.270000457763672
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-01-01-01-22.wav",
+    "duration": 3.54,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      200.57000732421875,
+      31.979999542236328,
+      2.2195000648498535,
+      10.97130012512207,
+      10.600000381469727
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-01-01-02-22.wav",
+    "duration": 3.44,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      223.16000366210938,
+      48.470001220703125,
+      1.728700041770935,
+      12.11520004272461,
+      10.550000190734863
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-01-02-01-22.wav",
+    "duration": 3.5,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      209.35000610351562,
+      29.670000076293945,
+      1.6868000030517578,
+      12.274900436401367,
+      10.739999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-01-02-02-22.wav",
+    "duration": 3.5,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      183.6300048828125,
+      29.90999984741211,
+      1.3845000267028809,
+      10.445799827575684,
+      12.119999885559082
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-02-01-01-22.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      302.1700134277344,
+      78.80999755859375,
+      2.0360000133514404,
+      9.956199645996094,
+      12.09000015258789
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-02-01-02-22.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      275.3500061035156,
+      71.02999877929688,
+      2.0576999187469482,
+      9.410599708557129,
+      10.640000343322754
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-02-02-01-22.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      298.82000732421875,
+      64.5999984741211,
+      2.920799970626831,
+      11.30780029296875,
+      8.880000114440918
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-03-02-02-02-22.wav",
+    "duration": 3.94,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      284.8999938964844,
+      60.11000061035156,
+      2.141200065612793,
+      9.456100463867188,
+      10.15999984741211
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-01-01-01-22.wav",
+    "duration": 3.6,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      193.8000030517578,
+      26.229999542236328,
+      1.8422000408172607,
+      8.818499565124512,
+      12.529999732971191
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-01-01-02-22.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      202.4499969482422,
+      27.43000030517578,
+      1.743899941444397,
+      7.922999858856201,
+      14.460000038146973
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-01-02-01-22.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      204.82000732421875,
+      24.850000381469727,
+      1.3421000242233276,
+      8.150500297546387,
+      13.239999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-01-02-02-22.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      201.72000122070312,
+      20.579999923706055,
+      1.5953999757766724,
+      6.763599872589111,
+      12.65999984741211
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-02-01-01-22.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      208.6300048828125,
+      23.229999542236328,
+      2.1059999465942383,
+      9.487600326538086,
+      12.710000038146973
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-02-01-02-22.wav",
+    "duration": 3.64,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      219.08999633789062,
+      20.34000015258789,
+      1.5779999494552612,
+      9.137299537658691,
+      14.100000381469727
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-02-02-01-22.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      212.4199981689453,
+      12.979999542236328,
+      1.6168999671936035,
+      7.53249979019165,
+      12.069999694824219
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-04-02-02-02-22.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      204.82000732421875,
+      12.460000038146973,
+      2.1758999824523926,
+      8.945099830627441,
+      10.0
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-01-01-01-22.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      200.0800018310547,
+      35.81999969482422,
+      1.9155000448226929,
+      10.23330020904541,
+      11.25
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-01-01-02-22.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      209.89999389648438,
+      47.279998779296875,
+      1.9076000452041626,
+      9.741100311279297,
+      13.180000305175781
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-01-02-01-22.wav",
+    "duration": 3.87,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      207.35000610351562,
+      48.09000015258789,
+      1.822700023651123,
+      10.935500144958496,
+      9.859999656677246
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-01-02-02-22.wav",
+    "duration": 4.04,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      203.5800018310547,
+      35.45000076293945,
+      1.8143999576568604,
+      11.068099975585938,
+      11.329999923706055
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-01-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-02-01-01-22.wav",
+    "duration": 3.87,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      261.9100036621094,
+      46.31999969482422,
+      2.1250998973846436,
+      10.24269962310791,
+      10.630000114440918
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-01-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-02-01-02-22.wav",
+    "duration": 3.9,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      252.13999938964844,
+      53.650001525878906,
+      2.0664000511169434,
+      9.605600357055664,
+      12.359999656677246
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-02-01-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-02-02-01-22.wav",
+    "duration": 4.24,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      259.7799987792969,
+      42.5,
+      1.4836000204086304,
+      8.692000389099121,
+      12.770000457763672
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-02-02-22": {
+    "wav": "data/raw/RAVDESS/Actor_22/03-01-05-02-02-02-22.wav",
+    "duration": 4.2,
+    "speaker_id": "ravdess_Actor_22",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      270.1000061035156,
+      46.970001220703125,
+      2.16759991645813,
+      9.23289966583252,
+      11.489999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-01-01-01-01-23.wav",
+    "duration": 3.8,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      151.63999938964844,
+      22.68000030517578,
+      1.5896999835968018,
+      10.509699821472168,
+      12.550000190734863
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-01-01-01-02-23.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      152.13999938964844,
+      17.989999771118164,
+      1.7283999919891357,
+      10.431699752807617,
+      11.329999923706055
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-01-01-02-01-23.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      151.39999389648438,
+      17.020000457763672,
+      1.61489999294281,
+      10.638299942016602,
+      10.5600004196167
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-01-01-02-02-23.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      151.7100067138672,
+      19.600000381469727,
+      1.576200008392334,
+      11.167900085449219,
+      9.859999656677246
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-01-01-01-23.wav",
+    "duration": 3.97,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      132.49000549316406,
+      24.520000457763672,
+      2.5446999073028564,
+      11.95110034942627,
+      9.90999984741211
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-01-01-02-23.wav",
+    "duration": 4.07,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      136.30999755859375,
+      28.40999984741211,
+      2.306999921798706,
+      11.652400016784668,
+      9.989999771118164
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-01-02-01-23.wav",
+    "duration": 4.17,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      142.14999389648438,
+      30.829999923706055,
+      2.0520999431610107,
+      12.774700164794922,
+      8.640000343322754
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-01-02-02-23.wav",
+    "duration": 4.0,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      132.74000549316406,
+      26.729999542236328,
+      2.4056999683380127,
+      14.66450023651123,
+      8.770000457763672
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-02-01-01-23.wav",
+    "duration": 4.6,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      138.72000122070312,
+      23.239999771118164,
+      2.0934998989105225,
+      12.172699928283691,
+      11.270000457763672
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-02-01-02-23.wav",
+    "duration": 4.6,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      138.44000244140625,
+      22.770000457763672,
+      2.305500030517578,
+      12.330499649047852,
+      10.789999961853027
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-02-02-01-23.wav",
+    "duration": 4.1,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      135.85000610351562,
+      23.079999923706055,
+      2.1208999156951904,
+      13.817000389099121,
+      8.5
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-02-02-02-02-23.wav",
+    "duration": 4.57,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      137.08999633789062,
+      25.6299991607666,
+      1.934999942779541,
+      12.206199645996094,
+      9.850000381469727
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-01-01-01-23.wav",
+    "duration": 3.34,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      218.92999267578125,
+      39.439998626708984,
+      2.4256999492645264,
+      14.768799781799316,
+      10.170000076293945
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-01-01-02-23.wav",
+    "duration": 3.27,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      218.97999572753906,
+      48.880001068115234,
+      2.260200023651123,
+      13.268899917602539,
+      9.760000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-01-02-01-23.wav",
+    "duration": 3.24,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      187.10000610351562,
+      16.940000534057617,
+      2.583699941635132,
+      13.156700134277344,
+      8.789999961853027
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-01-02-02-23.wav",
+    "duration": 3.27,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      176.08999633789062,
+      20.0,
+      2.711899995803833,
+      12.24269962310791,
+      7.940000057220459
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-02-01-01-23.wav",
+    "duration": 3.24,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      273.95001220703125,
+      50.61000061035156,
+      2.251800060272217,
+      11.376199722290039,
+      10.789999961853027
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-02-01-02-23.wav",
+    "duration": 3.2,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      277.7699890136719,
+      41.529998779296875,
+      2.6637001037597656,
+      11.364700317382812,
+      11.069999694824219
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-02-02-01-23.wav",
+    "duration": 3.24,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      252.11000061035156,
+      37.779998779296875,
+      2.2444000244140625,
+      13.194600105285645,
+      9.039999961853027
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-03-02-02-02-23.wav",
+    "duration": 3.24,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      243.5800018310547,
+      42.209999084472656,
+      2.640199899673462,
+      12.960700035095215,
+      8.779999732971191
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-01-01-01-23.wav",
+    "duration": 3.6,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      125.62999725341797,
+      17.25,
+      2.200900077819824,
+      12.400799751281738,
+      11.069999694824219
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-01-01-02-23.wav",
+    "duration": 3.87,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      124.37999725341797,
+      15.979999542236328,
+      1.9474999904632568,
+      11.560500144958496,
+      12.630000114440918
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-01-02-01-23.wav",
+    "duration": 3.57,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      137.5800018310547,
+      15.65999984741211,
+      1.74590003490448,
+      9.931599617004395,
+      9.920000076293945
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-01-02-02-23.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      132.22999572753906,
+      13.260000228881836,
+      1.9081000089645386,
+      10.168000221252441,
+      9.149999618530273
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-02-01-01-23.wav",
+    "duration": 4.27,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      181.22999572753906,
+      29.25,
+      1.7759000062942505,
+      8.782500267028809,
+      12.510000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-02-01-02-23.wav",
+    "duration": 4.37,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      171.17999267578125,
+      20.040000915527344,
+      1.736799955368042,
+      8.961299896240234,
+      12.039999961853027
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-02-02-01-23.wav",
+    "duration": 3.94,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      169.22999572753906,
+      12.760000228881836,
+      2.0632998943328857,
+      11.739700317382812,
+      9.800000190734863
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-04-02-02-02-23.wav",
+    "duration": 4.74,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      167.85000610351562,
+      15.039999961853027,
+      1.8006999492645264,
+      9.272100448608398,
+      11.739999771118164
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-01-01-01-23.wav",
+    "duration": 3.3,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      231.36000061035156,
+      72.27999877929688,
+      2.7167000770568848,
+      13.869400024414062,
+      8.510000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-01-01-02-23.wav",
+    "duration": 3.3,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      221.0,
+      38.08000183105469,
+      2.3445000648498535,
+      13.544599533081055,
+      8.819999694824219
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-01-02-01-23.wav",
+    "duration": 3.27,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      210.1699981689453,
+      37.95000076293945,
+      2.7644999027252197,
+      15.601499557495117,
+      7.230000019073486
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-01-02-02-23.wav",
+    "duration": 3.34,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      215.27999877929688,
+      36.59000015258789,
+      2.0673000812530518,
+      13.814800262451172,
+      7.579999923706055
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-01-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-02-01-01-23.wav",
+    "duration": 3.4,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      307.07000732421875,
+      55.619998931884766,
+      2.3169000148773193,
+      9.864299774169922,
+      10.569999694824219
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-01-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-02-01-02-23.wav",
+    "duration": 3.34,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      313.25,
+      46.5,
+      1.9757000207901,
+      11.824299812316895,
+      11.649999618530273
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-02-01-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-02-02-01-23.wav",
+    "duration": 3.24,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      312.6000061035156,
+      50.540000915527344,
+      1.8125,
+      10.551400184631348,
+      12.010000228881836
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-02-02-23": {
+    "wav": "data/raw/RAVDESS/Actor_23/03-01-05-02-02-02-23.wav",
+    "duration": 3.3,
+    "speaker_id": "ravdess_Actor_23",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      298.29998779296875,
+      50.40999984741211,
+      1.5128999948501587,
+      10.18910026550293,
+      13.140000343322754
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-01-01-01-01-24.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      221.19000244140625,
+      21.06999969482422,
+      1.6198999881744385,
+      8.651399612426758,
+      14.449999809265137
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-01-01-01-02-24.wav",
+    "duration": 3.64,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      221.7100067138672,
+      29.270000457763672,
+      1.9093999862670898,
+      10.018199920654297,
+      11.829999923706055
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-01-01-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-01-01-02-01-24.wav",
+    "duration": 3.64,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      231.16000366210938,
+      36.470001220703125,
+      1.682800054550171,
+      9.314299583435059,
+      13.329999923706055
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-01-01-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-01-01-02-02-24.wav",
+    "duration": 3.6,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      226.6699981689453,
+      23.780000686645508,
+      1.347499966621399,
+      7.519999980926514,
+      14.270000457763672
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-01-01-01-24.wav",
+    "duration": 3.57,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      229.11000061035156,
+      41.150001525878906,
+      1.8493000268936157,
+      8.471199989318848,
+      12.59000015258789
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-01-01-02-24.wav",
+    "duration": 3.5,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      230.64999389648438,
+      31.149999618530273,
+      1.5806000232696533,
+      8.980400085449219,
+      12.539999961853027
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-01-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-01-02-01-24.wav",
+    "duration": 3.87,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      215.85000610351562,
+      7.989999771118164,
+      1.3279999494552612,
+      7.262599945068359,
+      13.649999618530273
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-01-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-01-02-02-24.wav",
+    "duration": 3.7,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      215.47999572753906,
+      12.619999885559082,
+      1.3777999877929688,
+      8.473699569702148,
+      12.619999885559082
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-02-01-01-24.wav",
+    "duration": 4.1,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      225.47999572753906,
+      31.18000030517578,
+      1.0190000534057617,
+      7.963600158691406,
+      14.4399995803833
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-02-01-02-24.wav",
+    "duration": 4.07,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      232.0500030517578,
+      30.200000762939453,
+      1.4664000272750854,
+      10.298199653625488,
+      13.15999984741211
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-02-02-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-02-02-01-24.wav",
+    "duration": 4.04,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      224.8300018310547,
+      26.709999084472656,
+      1.7325999736785889,
+      9.580900192260742,
+      14.069999694824219
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-02-02-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-02-02-02-02-24.wav",
+    "duration": 4.1,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "neu",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      220.99000549316406,
+      26.959999084472656,
+      1.4472999572753906,
+      8.300299644470215,
+      12.710000038146973
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-01-01-01-24.wav",
+    "duration": 3.6,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      231.00999450683594,
+      36.599998474121094,
+      1.7625000476837158,
+      10.156900405883789,
+      12.390000343322754
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-01-01-02-24.wav",
+    "duration": 3.9,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      233.1300048828125,
+      38.099998474121094,
+      1.6125999689102173,
+      8.6496000289917,
+      13.260000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-01-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-01-02-01-24.wav",
+    "duration": 3.5,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      235.94000244140625,
+      34.16999816894531,
+      1.6851999759674072,
+      10.90839958190918,
+      12.279999732971191
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-01-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-01-02-02-24.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      238.00999450683594,
+      33.22999954223633,
+      1.2457000017166138,
+      7.119100093841553,
+      13.289999961853027
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-02-01-01-24.wav",
+    "duration": 4.0,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      262.80999755859375,
+      39.38999938964844,
+      1.8040000200271606,
+      9.108400344848633,
+      13.640000343322754
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-02-01-02-24.wav",
+    "duration": 3.77,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      241.38999938964844,
+      35.45000076293945,
+      1.4079999923706055,
+      9.976400375366211,
+      12.59000015258789
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-03-02-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-02-02-01-24.wav",
+    "duration": 3.87,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      277.2799987792969,
+      32.25,
+      1.371399998664856,
+      9.396200180053711,
+      12.949999809265137
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-03-02-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-03-02-02-02-24.wav",
+    "duration": 3.87,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "hap",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      346.17999267578125,
+      46.88999938964844,
+      1.7099000215530396,
+      9.095399856567383,
+      13.479999542236328
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-01-01-01-24.wav",
+    "duration": 4.1,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      211.33999633789062,
+      42.060001373291016,
+      1.9535000324249268,
+      8.728899955749512,
+      13.579999923706055
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-01-01-02-24.wav",
+    "duration": 3.97,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      210.61000061035156,
+      10.720000267028809,
+      1.5318000316619873,
+      8.57919979095459,
+      13.09000015258789
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-01-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-01-02-01-24.wav",
+    "duration": 3.54,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      214.5399932861328,
+      21.770000457763672,
+      1.4711999893188477,
+      7.207300186157227,
+      15.600000381469727
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-01-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-01-02-02-24.wav",
+    "duration": 3.84,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      177.1300048828125,
+      53.52000045776367,
+      1.8789000511169434,
+      7.236800193786621,
+      11.149999618530273
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-02-01-01-24.wav",
+    "duration": 4.4,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      311.05999755859375,
+      50.34000015258789,
+      1.7793999910354614,
+      12.326600074768066,
+      11.680000305175781
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-02-01-02-24.wav",
+    "duration": 4.57,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      263.17999267578125,
+      77.37000274658203,
+      2.484100103378296,
+      12.723999977111816,
+      9.270000457763672
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-04-02-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-02-02-01-24.wav",
+    "duration": 4.2,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      260.1700134277344,
+      66.5199966430664,
+      2.414299964904785,
+      13.322099685668945,
+      6.28000020980835
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-04-02-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-04-02-02-02-24.wav",
+    "duration": 4.67,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "sad",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      221.27999877929688,
+      67.30000305175781,
+      1.5872999429702759,
+      10.714300155639648,
+      9.930000305175781
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-01-01-01-24.wav",
+    "duration": 4.1,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      250.42999267578125,
+      32.38999938964844,
+      1.4330999851226807,
+      8.682999610900879,
+      12.770000457763672
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-01-01-02-24.wav",
+    "duration": 3.74,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      265.5299987792969,
+      32.56999969482422,
+      1.7647000551223755,
+      9.384300231933594,
+      12.180000305175781
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-01-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-01-02-01-24.wav",
+    "duration": 3.67,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      220.97000122070312,
+      33.400001525878906,
+      1.7825000286102295,
+      10.152899742126465,
+      11.300000190734863
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-01-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-01-02-02-24.wav",
+    "duration": 4.2,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      244.25999450683594,
+      22.59000015258789,
+      1.4668999910354614,
+      9.605299949645996,
+      11.640000343322754
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-01-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-02-01-01-24.wav",
+    "duration": 4.37,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      278.0899963378906,
+      33.81999969482422,
+      1.6375999450683594,
+      9.498200416564941,
+      12.40999984741211
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-01-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-02-01-02-24.wav",
+    "duration": 4.37,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      280.79998779296875,
+      39.650001525878906,
+      1.5670000314712524,
+      7.5279998779296875,
+      13.510000228881836
+    ],
+    "transcript": "Kids are talking by the door."
+  },
+  "ravdess_03-01-05-02-02-01-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-02-02-01-24.wav",
+    "duration": 4.17,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      242.69000244140625,
+      25.1200008392334,
+      1.7031999826431274,
+      12.950300216674805,
+      9.449999809265137
+    ],
+    "transcript": "Dogs are sitting by the door."
+  },
+  "ravdess_03-01-05-02-02-02-24": {
+    "wav": "data/raw/RAVDESS/Actor_24/03-01-05-02-02-02-24.wav",
+    "duration": 5.11,
+    "speaker_id": "ravdess_Actor_24",
+    "emotion_label": "ang",
+    "language": "en",
+    "dataset": "ravdess",
+    "acoustic_phys": [
+      256.82000732421875,
+      30.549999237060547,
+      1.2496999502182007,
+      8.65820026397705,
+      12.470000267028809
+    ],
+    "transcript": "Dogs are sitting by the door."
+  }
+}
